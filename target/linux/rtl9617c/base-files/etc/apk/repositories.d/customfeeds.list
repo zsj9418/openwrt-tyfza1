@@ -1,0 +1,6 @@
+# TYFZA1 fork: DLLKIDS community feed, forced to the aarch64_cortex-a53
+# userspace arch (matches the official snapshot feeds above). Its ECDSA P-256
+# key is /etc/apk/keys/dllkids-feed.pub.pem. Keep this in sync with
+# `wget -qO- https://down.dllkids.xyz/openwrt-feed/openwrt-feed-setup.sh | sh`,
+# which rewrites this same file.
+https://down.dllkids.xyz/openwrt-feed/25.12/aarch64_cortex-a53/packages.adb

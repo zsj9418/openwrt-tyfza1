@@ -1,0 +1,14 @@
+#!/bin/sh
+# SPDX-License-Identifier: GPL-2.0-or-later
+# TYFZA1 fork: make the maofan theme the active one. The theme package only
+# registers it (luci.themes.Maofan); setting luci.main.mediaurlbase is what
+# makes it the default. The guard checks a path that exists once the theme is
+# installed, because a non-zero exit makes uci-defaults re-run on every boot.
+[ "$(uci -q get luci.main.tyfza1_theme_migrated)" = 1 ] && exit 0
+[ -d /www/luci-static/maofan ] || exit 1
+uci batch <<'EOF'
+set luci.themes.Maofan='/luci-static/maofan'
+set luci.main.mediaurlbase='/luci-static/maofan'
+set luci.main.tyfza1_theme_migrated='1'
+commit luci
+EOF

@@ -18,6 +18,11 @@ define Build/tyfza1-dtb
 endef
 
 define Device/tianyi_tyfza1
+  # Firmware name = build date + device model + version. Device/Default sets
+  # DEVICE_IMG_PREFIX from IMG_PREFIX before this runs, so overriding it here
+  # (immediately, after that default) wins. $(1) is the device profile name and
+  # DEVICE_IMG_NAME appends the filesystem and image type afterwards.
+  DEVICE_IMG_PREFIX := $(shell date +%Y%m%d)-$(1)-$(call sanitize,$(VERSION_NUMBER))
   DEVICE_VENDOR := Tianyi
   DEVICE_MODEL := TYFZA1
   DEVICE_VARIANT := native bring-up

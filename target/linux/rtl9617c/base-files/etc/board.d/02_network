@@ -4,7 +4,10 @@
 
 board_config_update
 lan_ports="lan1 lan2 lan3 lan4"
-ucidef_set_interfaces_lan_wan "$lan_ports" "pon0"
+# TYFZA1 fork: default LAN address is 192.168.3.3 (config_generate turns the
+# bare address into network.lan.ipaddr='192.168.3.3/24' with a /24 netmask).
+ucidef_set_interface lan device "$lan_ports" ipaddr "192.168.3.3"
+ucidef_set_interface_wan "pon0"
 if [ -f /tmp/tyfza1-factory/lan_mac ]; then
 	read -r address < /tmp/tyfza1-factory/lan_mac
 	ucidef_set_interface_macaddr lan "$address"

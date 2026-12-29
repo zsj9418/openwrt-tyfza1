@@ -5,3 +5,11 @@ src-git luci https://github.com/openwrt/luci.git^86d1549227ffef9cf60418583b7b4b9
 src-git routing https://github.com/openwrt/routing.git
 src-git telephony https://github.com/openwrt/telephony.git
 src-git video https://github.com/openwrt/video.git
+# TYFZA1 fork: third-party panels and cores. Feed names must match \w+ (no
+# hyphens) or scripts/feeds rejects the line, and each commit is pinned so a
+# build is reproducible. maofan replaces argon as the default theme.
+src-git small https://github.com/kenzok8/small.git^35fffde02c6592fd2d8a8a1fd88a550b8bd577bc
+src-git smallpkg https://github.com/kenzok8/small-package.git^2ce92e3ef8f59fb1767251e5dbdd0f54adbfc52b
+src-git lucky https://github.com/gdy666/luci-app-lucky.git^6a45642e369c70d8eb4ecb7aba092e2787d42dfb
+src-git zmesh https://github.com/fxfall/zmesh.git^81715eaa15124e55870951b140ff0742dfe2653e
+src-git maofan https://github.com/huladabang/luci-theme-maofan.git^3de4a422ac5a512802bee6d0a44578afe6e663c2

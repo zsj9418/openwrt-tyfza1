@@ -41,7 +41,9 @@ runs:
         ./scripts/feeds update -a
         ./scripts/feeds install -a
         make defconfig
-        for package in tyfza1-runtime-firmware luci-theme-argon luci-app-tyfza1-pon; do
+        for package in tyfza1-runtime-firmware luci-theme-maofan luci-app-tyfza1-pon \
+          luci-app-unishare unishare luci-app-honk honk luci-app-lucky lucky \
+          luci-app-zmesh zmeshd zmesh-ctl; do
           grep -qx "CONFIG_PACKAGE_$package=y" .config || { echo "Missing after defconfig: $package"; exit 1; }
         done
         # Parses the Makefiles and checks the host before anything is built.

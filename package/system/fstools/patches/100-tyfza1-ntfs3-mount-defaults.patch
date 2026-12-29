@@ -1,0 +1,36 @@
+From: TYFZA1 fork
+Subject: block: default ntfs3 mounts to Chinese-friendly options
+
+An NTFS volume mounted without an fstab entry goes through the anonymous
+mount path (mount_device() with m == NULL), so it is mounted with no options
+at all. On this board that shows garbage for non-ASCII filenames and mounts
+without the ownership that the sharing stack expects.
+
+Give anonymous ntfs* mounts the same defaults the TYFZA1 image wants:
+rw,relatime,uid=65534,gid=65534,force,iocharset=utf8. An explicit fstab
+entry still wins, because the options are only injected when m is NULL.
+
+--- a/block.c
++++ b/block.c
+@@ -1103,6 +1103,7 @@
+ static int mount_device(struct probe_info *pr, const char *options, int type)
+ {
+ 	struct mount *m;
++	struct mount ntfs_m;
+ 	struct stat st;
+ 	char *_target = NULL;
+ 	char *target;
+@@ -1201,6 +1202,13 @@
+ 	if (!lstat(target, &st) && S_ISLNK(st.st_mode))
+ 		unlink(target);
+
++	/* TYFZA1: anonymous ntfs* mounts get Chinese-friendly defaults. */
++	if (!m && pr->type && !strncmp(pr->type, "ntfs", 4)) {
++		memset(&ntfs_m, 0, sizeof(ntfs_m));
++		ntfs_m.options = "rw,relatime,uid=65534,gid=65534,force,iocharset=utf8";
++		m = &ntfs_m;
++	}
++
+ 	err = handle_mount(pr->dev, target, pr->type, m);
+ 	if (err) {
+ 		ULOG_ERR("mounting %s (%s) as %s failed (%d) - %m\n",
