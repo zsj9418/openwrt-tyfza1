@@ -74,6 +74,7 @@ define Package/base-files/conffiles
 /etc/shinit
 /etc/sysctl.conf
 /etc/sysupgrade.conf
+/etc/apk/repositories.d/customfeeds.list
 $(call $(TARGET)/conffiles)
 endef
 
@@ -168,7 +169,6 @@ ifeq ($(CONFIG_LEGACY_SDCARD_SUPPORT),)
   endef
 endif
 
-
 define Package/base-files/install
 	$(CP) ./files/* $(1)/
 	$(Package/base-files/install-key)
@@ -193,7 +193,6 @@ define Package/base-files/install
 		$(1)/etc/openwrt_release \
 		$(1)/etc/openwrt_version \
 		$(1)/usr/lib/os-release
-
 
 	$(SED) "s#%PATH%#$(TARGET_INIT_PATH)#g" \
 		$(1)/sbin/hotplug-call \
@@ -257,6 +256,11 @@ ifneq ($(CONFIG_USE_APK),)
 	mkdir -p $(1)/etc/apk/repositories.d
 	$(call FeedSourcesAppendAPK,$(1)/etc/apk/repositories.d/distfeeds.list)
 	$(VERSION_SED_SCRIPT) $(1)/etc/apk/repositories.d/distfeeds.list
+	# 预防性适配：显式创建 customfeeds.list 并声明为 conffiles，
+	# 确保无论上游 apk 包如何变动，base-files 始终是该文件的权威所有者。
+	# 即使 apk-mbedtls 或其他包先安装了此文件，base-files 作为后安装的包
+	# 会通过 conffiles 机制在升级时保留用户修改，并在首次安装时覆盖空文件。
+	touch $(1)/etc/apk/repositories.d/customfeeds.list
 
 	rm -f $(1)/etc/uci-defaults/13_fix-group-user
 	rm -f $(1)/sbin/pkg_check
