@@ -71,21 +71,16 @@ MESON_ARGS += \
 	-Dcrypto_backend=$(BUILD_VARIANT) \
 	-Dminimal=true
 
-define Package/apk/conffiles
-/etc/apk/repositories.d/customfeeds.list
-endef
-
-Package/apk-mbedtls/conffiles = $(Package/apk/conffiles)
-Package/apk-openssl/conffiles = $(Package/apk/conffiles)
+# TYFZA1 fork: /etc/apk/repositories.d/customfeeds.list is provided and declared
+# as a conffile by base-files (from target/linux/rtl9617c/base-files/, carrying
+# the DLLKIDS feed). Installing it here as well makes apk abort the image build
+# with "trying to overwrite ... owned by apk-mbedtls", so apk no longer ships it.
 
 define Package/apk/default/install
 	$(INSTALL_DIR) $(1)/lib/apk/db
 
 	$(INSTALL_DIR) $(1)/usr/bin
 	$(INSTALL_BIN) $(PKG_INSTALL_DIR)/usr/bin/apk $(1)/usr/bin/apk
-
-	$(INSTALL_DIR) $(1)/etc/apk/repositories.d
-	$(INSTALL_DATA) ./files/customfeeds.list $(1)/etc/apk/repositories.d/customfeeds.list
 endef
 
 Package/apk-mbedtls/install = $(Package/apk/default/install)
