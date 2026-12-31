@@ -1,12 +1,15 @@
 name: Build firmware
 # Acceptance build: the committed tree alone must produce the TYFZA1 firmware,
-# with nothing but the host dependencies and the seed config.
+# with nothing but the host dependencies and the seed config. On success the
+# image files are published as a GitHub Release tagged v<VERSION>-<YYYYMMDD>.
 on:
   workflow_dispatch:
   push:
     branches: [master]
 permissions:
-  contents: read
+  # contents: write is required to create the release and its tag; the build
+  # itself only needs read.
+  contents: write
 jobs:
   build:
     runs-on: ubuntu-24.04
@@ -30,3 +33,73 @@ jobs:
             build-serial.log
           if-no-files-found: warn
           retention-days: 14
+      # Only on a successful build. The release carries the flashable .bin
+      # images alone: bin/targets/rtl9617c/generic also holds the packages/
+      # directory (which a release cannot attach) plus the dtb/itb/squashfs/
+      # sha256sums/profiles.json files, which users do not flash.
+      - name: Publish release
+        if: success()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          shopt -s nullglob
+          version=$(sed -n 's/^CONFIG_VERSION_NUMBER="\(.*\)"$/\1/p' \
+            target/linux/rtl9617c/tyfza1-port/tyfza1.config)
+          [ -n "$version" ] || { echo "cannot read CONFIG_VERSION_NUMBER"; exit 1; }
+          # -u keeps the tag date in step with the image prefix date in
+          # target/linux/rtl9617c/image/Makefile.
+          tag="v${version}-$(date -u +%Y%m%d)"
+
+          # nullglob drops the glob when nothing was built. The if/fi form
+          # matters: a bare "[ -f ] && assets+=(...)" would leave a failing
+          # status as the last command of the loop body and trip set -e.
+          assets=()
+          for f in bin/targets/rtl9617c/generic/*.bin; do
+            if [ -f "$f" ]; then assets+=("$f"); fi
+          done
+          ((${#assets[@]})) || { echo "no .bin image under bin/targets/rtl9617c/generic"; exit 1; }
+
+          # Login hint, read from the tree that was just built so the note
+          # cannot drift from the firmware: the LAN address from
+          # board.d/02_network, the root password state from base-files'
+          # /etc/shadow (an empty hash is the shipped default = no password).
+          lan_ip=$(sed -n 's/.*ipaddr "\([^"]*\)".*/\1/p' \
+            target/linux/rtl9617c/base-files/etc/board.d/02_network 2>/dev/null \
+            | head -n1 || true)
+          [ -n "$lan_ip" ] || lan_ip=192.168.3.3
+          root_hash=$(awk -F: '$1=="root"{print $2; exit}' \
+            package/base-files/files/etc/shadow 2>/dev/null || true)
+
+          {
+            echo "TYFZA1 固件 ${version}（构建于 $(date -u +%Y-%m-%dT%H:%M:%SZ)）"
+            echo
+            echo "刷机文件（.bin）："
+            for f in "${assets[@]}"; do
+              echo "- \`$(basename "$f")\` — sha256 \`$(sha256sum "$f" | cut -d' ' -f1)\`"
+            done
+            echo
+            echo '### 登录信息'
+            echo
+            echo '| 项目 | 值 |'
+            echo '| --- | --- |'
+            echo "| 地址 | http://${lan_ip} |"
+            echo '| 用户名 | root |'
+            # Empty when the firmware ships no root password ("无密码就显示为空").
+            echo "| 密码 | ${root_hash:+（已设置，见设备 /etc/shadow）} |"
+            if [ -z "$root_hash" ]; then
+              echo
+              echo '密码一栏为空表示 root 未设密码，首次登录后请尽快设置。'
+            fi
+          } > release-notes.md
+
+          if gh release view "$tag" >/dev/null 2>&1; then
+            # Same-day rebuild: refresh the assets instead of failing on an
+            # already existing release.
+            gh release upload "$tag" "${assets[@]}" --clobber
+          else
+            gh release create "$tag" "${assets[@]}" \
+              --target "$GITHUB_SHA" \
+              --title "TYFZA1 ${version} $(date -u +%Y-%m-%d)" \
+              --notes-file release-notes.md
+          fi

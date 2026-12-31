@@ -1,0 +1,14 @@
+{
+  "admin/network/tcp_cc": {
+    "title": "拥塞控制",
+    "order": 66,
+    "action": {
+      "type": "view",
+      "path": "tcp_cc"
+    },
+    "depends": {
+      "acl": [ "luci-app-tcp-cc" ],
+      "uci": { "tcp_cc": true }
+    }
+  }
+}

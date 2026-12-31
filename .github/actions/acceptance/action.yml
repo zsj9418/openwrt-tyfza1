@@ -43,7 +43,8 @@ runs:
         make defconfig
         for package in tyfza1-runtime-firmware luci-theme-maofan luci-app-tyfza1-pon \
           luci-app-unishare unishare luci-app-honk honk luci-app-lucky lucky \
-          luci-app-zmesh zmeshd zmesh-ctl; do
+          luci-app-zmesh zmeshd zmesh-ctl \
+          luci-app-rtl9617c-multiwan rtl9617c-mwan-tcn conntrack kmod-tcp-bbr; do
           grep -qx "CONFIG_PACKAGE_$package=y" .config || { echo "Missing after defconfig: $package"; exit 1; }
         done
         # Parses the Makefiles and checks the host before anything is built.

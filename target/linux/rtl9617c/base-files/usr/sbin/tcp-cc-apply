@@ -1,0 +1,65 @@
+#!/bin/sh
+# OpenWrt / ImmortalWrt 24/25 通用 TCP 拥塞控制应用脚本（BBR / CUBIC）
+LOCK_DIR="/var/run/tcp_cc_apply.lock"
+if ! mkdir "$LOCK_DIR" 2>/dev/null; then
+  OLD_PID="$(cat "${LOCK_DIR}/pid" 2>/dev/null || true)"
+  if [ -n "$OLD_PID" ] && kill -0 "$OLD_PID" 2>/dev/null; then
+    exit 0
+  fi
+  rm -rf "$LOCK_DIR"
+  mkdir "$LOCK_DIR" 2>/dev/null || exit 0
+fi
+echo "$$" > "${LOCK_DIR}/pid" 2>/dev/null || true
+trap 'rm -rf "$LOCK_DIR"' EXIT INT TERM
+
+ALGO="$(uci -q get tcp_cc.main.algorithm 2>/dev/null || echo cubic)"
+case "$ALGO" in
+  bbr|cubic) ;;
+  *) ALGO="cubic" ;;
+esac
+
+if [ "$ALGO" = "bbr" ]; then
+  if ! grep -qw 'bbr' /proc/sys/net/ipv4/tcp_available_congestion_control 2>/dev/null; then
+    modprobe tcp_bbr 2>/dev/null || insmod tcp_bbr 2>/dev/null || true
+  fi
+  if ! grep -qw 'bbr' /proc/sys/net/ipv4/tcp_available_congestion_control 2>/dev/null; then
+    ALGO="cubic"
+    CUR_UCI="$(uci -q get tcp_cc.main.algorithm 2>/dev/null || true)"
+    if [ "$CUR_UCI" != "cubic" ]; then
+      uci -q set tcp_cc.main.algorithm='cubic'
+      uci -q commit tcp_cc
+    fi
+  fi
+fi
+
+rm -f /etc/sysctl.d/99-turboacc-bbr.conf /etc/sysctl.d/99-bbr.conf /etc/sysctl.d/99-accel-bbr.conf
+mkdir -p /etc/sysctl.d
+TARGET_LINE="net.ipv4.tcp_congestion_control=${ALGO}"
+CONF_FILE="/etc/sysctl.d/99-z-tcp-cc.conf"
+if [ ! -f "$CONF_FILE" ] || [ "$(cat "$CONF_FILE" 2>/dev/null)" != "$TARGET_LINE" ]; then
+  printf '%s\n' "$TARGET_LINE" > "${CONF_FILE}.tmp" && mv -f "${CONF_FILE}.tmp" "$CONF_FILE"
+fi
+
+CUR_KERN="$(cat /proc/sys/net/ipv4/tcp_congestion_control 2>/dev/null || true)"
+if [ "$CUR_KERN" != "$ALGO" ]; then
+  if [ -w /proc/sys/net/ipv4/tcp_congestion_control ]; then
+    printf '%s\n' "$ALGO" > /proc/sys/net/ipv4/tcp_congestion_control 2>/dev/null || sysctl -w "$TARGET_LINE" >/dev/null 2>&1 || true
+  else
+    sysctl -w "$TARGET_LINE" >/dev/null 2>&1 || true
+  fi
+fi
+
+# 若与 MTK 闭源 accel_switch 互斥框架共存，自动保持双向状态一致（零环路防冲突）
+if [ "${TCP_CC_SYNC_FROM:-}" != "accel_switch" ] && [ -f /etc/config/accel_switch ] && [ -x /usr/sbin/accel-switch-apply ]; then
+  ACCEL_MODE="$(uci -q get accel_switch.main.mode 2>/dev/null || true)"
+  if [ "$ALGO" = "bbr" ] && [ "$ACCEL_MODE" != "bbr" ]; then
+    uci -q set accel_switch.main.mode='bbr'
+    uci -q commit accel_switch
+    TCP_CC_SYNC_FROM=tcp_cc /usr/sbin/accel-switch-apply >/dev/null 2>&1 || true
+  elif [ "$ALGO" = "cubic" ] && [ "$ACCEL_MODE" = "bbr" ]; then
+    uci -q set accel_switch.main.mode='off'
+    uci -q commit accel_switch
+    TCP_CC_SYNC_FROM=tcp_cc /usr/sbin/accel-switch-apply >/dev/null 2>&1 || true
+  fi
+fi
+exit 0

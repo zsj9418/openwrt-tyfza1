@@ -1,0 +1,19 @@
+{
+  "luci-app-tcp-cc": {
+    "description": "Grant UCI and live kernel congestion control access for TCP Congestion Control switch",
+    "read": {
+      "uci": [ "tcp_cc", "accel_switch" ],
+      "file": {
+        "/proc/sys/net/ipv4/tcp_congestion_control": [ "read" ],
+        "/proc/sys/net/ipv4/tcp_available_congestion_control": [ "read" ],
+        "/proc/sys/net/core/default_qdisc": [ "read" ]
+      }
+    },
+    "write": {
+      "uci": [ "tcp_cc" ],
+      "file": {
+        "/usr/sbin/tcp-cc-apply": [ "exec" ]
+      }
+    }
+  }
+}

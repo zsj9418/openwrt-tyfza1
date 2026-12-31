@@ -1,0 +1,3242 @@
+msgid ""
+msgstr "Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "(leave blank to keep unchanged)"
+msgstr ""
+
+msgid "0% CPU Offload-Safe Policy Routing"
+msgstr ""
+
+msgid "1. Multi-WAN Failover & Load-Balance Pools"
+msgstr ""
+
+msgid "1. Uplink Services (Broadband / IPTV / VOIP)"
+msgstr ""
+
+msgid "2. Physical LAN Port Binding & Single-Line Multiplexing"
+msgstr ""
+
+msgid "2. Policy Steering Rules (Port / IP / MAC / IP-Set)"
+msgstr ""
+
+msgid "3. Named nftables IP-Sets (ISP / Custom Destination Steering)"
+msgstr ""
+
+msgid "802.1p Priority (PCP)"
+msgstr ""
+
+msgid "Acceleration"
+msgstr ""
+
+msgid "Acceleration Cockpit"
+msgstr ""
+
+msgid "Actions"
+msgstr ""
+
+msgid "Active"
+msgstr ""
+
+msgid "Add IP-Set"
+msgstr ""
+
+msgid "Add Multi-WAN Pool"
+msgstr ""
+
+msgid "Add Policy Steering Rule"
+msgstr ""
+
+msgid "Add Pool"
+msgstr ""
+
+msgid "Add Rule"
+msgstr ""
+
+msgid "Add Service"
+msgstr ""
+
+msgid "Add WAN Service"
+msgstr ""
+
+msgid "Address / Gateway"
+msgstr ""
+
+msgid "Address Family"
+msgstr ""
+
+msgid "All Traffic"
+msgstr ""
+
+msgid "All-Offline Fallback"
+msgstr ""
+
+msgid "Allow binding all physical LAN ports away from br-lan (dangerous: may lock out WebUI)"
+msgstr ""
+
+msgid "Any"
+msgstr ""
+
+msgid "Any Port"
+msgstr ""
+
+msgid "Apply Now"
+msgstr ""
+
+msgid "Apply failed"
+msgstr ""
+
+msgid "Applying Multi-WAN Configuration"
+msgstr ""
+
+msgid "Auto"
+msgstr ""
+
+msgid "Automatically compiles safe bridges, VLANs, isolated ports, and macvlan stacks without conflicting with IPTV v2 or hardware multicast."
+msgstr ""
+
+msgid "Automatically enlist managed WAN interfaces into firewall wan zone"
+msgstr ""
+
+msgid "Automatically switch traffic back when primary WAN recovers"
+msgstr ""
+
+msgid "Balanced"
+msgstr ""
+
+msgid "Before applying changes, your original br-lan port list and firewall wan zone members are snapshotted to /etc/rtl9617c-multiwan/snapshot.json. Rolling back disables the orchestrator, deletes only mwan_* managed sections, and restores your original LAN ports."
+msgstr ""
+
+msgid "Bound"
+msgstr ""
+
+msgid "Bridge"
+msgstr ""
+
+msgid "Bridge:"
+msgstr ""
+
+msgid "Broadband Line 1"
+msgstr ""
+
+msgid "CIDR / IP Entries (one per line)"
+msgstr ""
+
+msgid "Cancel"
+msgstr ""
+
+msgid "Close"
+msgstr ""
+
+msgid "Compiling topology and nftables preview..."
+msgstr ""
+
+msgid "Configure Services"
+msgstr ""
+
+msgid "Confirm Rollback"
+msgstr ""
+
+msgid "Custom MAC Address"
+msgstr ""
+
+msgid "DHCP / IPoE (Router)"
+msgstr ""
+
+msgid "DPI module active alongside policy steering"
+msgstr ""
+
+msgid "Default LAN (br-lan)"
+msgstr ""
+
+msgid "Default pool updated."
+msgstr ""
+
+msgid "Degraded"
+msgstr ""
+
+msgid "Delegate to IPTV v2"
+msgstr ""
+
+msgid "Delete"
+msgstr ""
+
+msgid "Destination IP / CIDR"
+msgstr ""
+
+msgid "Destination IP-Set"
+msgstr ""
+
+msgid "Destination Port / Range"
+msgstr ""
+
+msgid "Detail"
+msgstr ""
+
+msgid "Device / Table"
+msgstr ""
+
+msgid "Disable Multi-WAN orchestrator, remove all managed mwan_* sections, and restore pre-apply LAN/firewall snapshot?"
+msgstr ""
+
+msgid "Disable Orchestrator"
+msgstr ""
+
+msgid "Disabled"
+msgstr ""
+
+msgid "Display Name"
+msgstr ""
+
+msgid "Dual-Stack (IPv4+IPv6)"
+msgstr ""
+
+msgid "Each physical port carries 1 untagged role plus optional tagged VLANs (e.g. 43:iptv1) on per-service non-VLAN-filtering bridges for full ASIC hardware multicast acceleration."
+msgstr ""
+
+msgid "Edit"
+msgstr ""
+
+msgid "Edit IP-Set"
+msgstr ""
+
+msgid "Edit Multi-WAN Pool"
+msgstr ""
+
+msgid "Edit Policy Steering Rule"
+msgstr ""
+
+msgid "Edit WAN Service"
+msgstr ""
+
+msgid "Enable & Apply"
+msgstr ""
+
+msgid "Enable Health Probe"
+msgstr ""
+
+msgid "Enable Multi-WAN & Service Orchestrator"
+msgstr ""
+
+msgid "Enabled"
+msgstr ""
+
+msgid "Entries"
+msgstr ""
+
+msgid "Event"
+msgstr ""
+
+msgid "Evict failed WAN conntrack & FE hardware flows on fake-up failover (prevents blackhole)"
+msgstr ""
+
+msgid "FE Hardware Flows"
+msgstr ""
+
+msgid "FE L3 Interfaces (EIF)"
+msgstr ""
+
+msgid "FE Source MAC Slots (SMAC)"
+msgstr ""
+
+msgid "Failover"
+msgstr ""
+
+msgid "Failover & Policy Steering"
+msgstr ""
+
+msgid "Failover (Priority Active-Standby)"
+msgstr ""
+
+msgid "Failover Priority (lower = higher)"
+msgstr ""
+
+msgid "Fall back to main routing table"
+msgstr ""
+
+msgid "Fallback"
+msgstr ""
+
+msgid "Family"
+msgstr ""
+
+msgid "First packet stamps ctmark [23:16] (0x00ff0000) without touching QoS v2 [31:24]; subsequent packets run at full RTL9617C hardware line rate."
+msgstr ""
+
+msgid "Flush HW Flows"
+msgstr ""
+
+msgid "Flush failed"
+msgstr ""
+
+msgid "Flushed conntrack & hardware flows for"
+msgstr ""
+
+msgid "Game UDP to Line 1"
+msgstr ""
+
+msgid "Gateway"
+msgstr ""
+
+msgid "Generated nftables (table inet rtl9617c_mwan)"
+msgstr ""
+
+msgid "Global settings saved."
+msgstr ""
+
+msgid "HW Bridge Learning"
+msgstr ""
+
+msgid "HW Flowtable Off"
+msgstr ""
+
+msgid "HW Flowtable On"
+msgstr ""
+
+msgid "HW NAT Offload"
+msgstr ""
+
+msgid "Health / Latency"
+msgstr ""
+
+msgid "Health Monitor (trackd)"
+msgstr ""
+
+msgid "ICMP Ping"
+msgstr ""
+
+msgid "IP-Set"
+msgstr ""
+
+msgid "IP-Set ID"
+msgstr ""
+
+msgid "IPTV"
+msgstr ""
+
+msgid "IPTV v2 Coordination"
+msgstr ""
+
+msgid "IPTV v2 Managed"
+msgstr ""
+
+msgid "IPTV v2 not installed"
+msgstr ""
+
+msgid "ISP / Custom CIDR Set"
+msgstr ""
+
+msgid "Inactive"
+msgstr ""
+
+msgid "Ingress Port"
+msgstr ""
+
+msgid "Internet"
+msgstr ""
+
+msgid "Isolate downstream LAN ports on shared bridge (recommended)"
+msgstr ""
+
+msgid "Isolated"
+msgstr ""
+
+msgid "L2 Bridge"
+msgstr ""
+
+msgid "L2 Bridge Pass-Through"
+msgstr ""
+
+msgid "LAN"
+msgstr ""
+
+msgid "Last update"
+msgstr ""
+
+msgid "Layer 1 & 2 Topology Orchestrator"
+msgstr ""
+
+msgid "Link Up"
+msgstr ""
+
+msgid "Load Weight"
+msgstr ""
+
+msgid "MAC"
+msgstr ""
+
+msgid "MTU"
+msgstr ""
+
+msgid "Match Conditions"
+msgstr ""
+
+msgid "Members (id:prio:weight)"
+msgstr ""
+
+msgid "Members (one per line: <service_id>:<priority>:<weight>)"
+msgstr ""
+
+msgid "Mode"
+msgstr ""
+
+msgid "Multi-WAN & Hardware Acceleration Cockpit"
+msgstr ""
+
+msgid "Multi-WAN & Services"
+msgstr ""
+
+msgid "Multi-WAN Failover & Policy Steering"
+msgstr ""
+
+msgid "Multi-WAN configuration applied successfully."
+msgstr ""
+
+msgid "Netmask"
+msgstr ""
+
+msgid "No Carrier"
+msgstr ""
+
+msgid "No Snapshot Yet"
+msgstr ""
+
+msgid "No WAN services configured yet. Open Services & Port Binding to add broadband or IPTV lines."
+msgstr ""
+
+msgid "No custom IP-Sets defined. Create one to steer ISP CIDRs or specific destination ranges."
+msgstr ""
+
+msgid "No failover events recorded yet."
+msgstr ""
+
+msgid "No policy steering rules yet. Traffic follows the default pool or standard route metrics."
+msgstr ""
+
+msgid "No pools configured yet. Add a failover or weighted load-balance pool."
+msgstr ""
+
+msgid "No services configured yet. Click Add Service to define PPPoE, DHCP, Bridge, or IPTV lines."
+msgstr ""
+
+msgid "None"
+msgstr ""
+
+msgid "None (use main route metric)"
+msgstr ""
+
+msgid "Offline"
+msgstr ""
+
+msgid "Offline Failure Threshold"
+msgstr ""
+
+msgid "Online"
+msgstr ""
+
+msgid "Open QoS v2"
+msgstr ""
+
+msgid "Operating Mode"
+msgstr ""
+
+msgid "Optical Uplink Device"
+msgstr ""
+
+msgid "Orchestrator & Health Probe Parameters"
+msgstr ""
+
+msgid "Other"
+msgstr ""
+
+msgid "PON Uplink & Ecosystem"
+msgstr ""
+
+msgid "PPPoE Dial (Router)"
+msgstr ""
+
+msgid "PPPoE Password"
+msgstr ""
+
+msgid "PPPoE Username"
+msgstr ""
+
+msgid "PPPoE account"
+msgstr ""
+
+msgid "PPPoE password"
+msgstr ""
+
+msgid "Per-Pkt"
+msgstr ""
+
+msgid "Planned estimate"
+msgstr ""
+
+msgid "Planned netifd Devices & Interfaces"
+msgstr ""
+
+msgid "Policy"
+msgstr ""
+
+msgid "Policy Rules"
+msgstr ""
+
+msgid "Pool"
+msgstr ""
+
+msgid "Pool ID"
+msgstr ""
+
+msgid "Pool Mode"
+msgstr ""
+
+msgid "Pool:"
+msgstr ""
+
+msgid "Port bindings saved. Preview or Apply to activate."
+msgstr ""
+
+msgid "Preview Topology"
+msgstr ""
+
+msgid "Preview nftables"
+msgstr ""
+
+msgid "Primary Failover Pool"
+msgstr ""
+
+msgid "Probe & Rollback"
+msgstr ""
+
+msgid "Probe Interval (seconds)"
+msgstr ""
+
+msgid "Probe Method"
+msgstr ""
+
+msgid "Probe Now"
+msgstr ""
+
+msgid "Probe Parameters & Safe Rollback"
+msgstr ""
+
+msgid "Probe Targets (comma-separated)"
+msgstr ""
+
+msgid "Probe Timeout (seconds)"
+msgstr ""
+
+msgid "Protocol"
+msgstr ""
+
+msgid "QoS v2 Absent"
+msgstr ""
+
+msgid "QoS v2 Isolated"
+msgstr ""
+
+msgid "RTL9617C Ecosystem Integration"
+msgstr ""
+
+msgid "RTL9617C Optical Gateway Control Plane"
+msgstr ""
+
+msgid "Recent Failover & Probe Events"
+msgstr ""
+
+msgid "Reconciling network, firewall, ip rules and nftables..."
+msgstr ""
+
+msgid "Recovery Success Threshold"
+msgstr ""
+
+msgid "Reject traffic when all members offline"
+msgstr ""
+
+msgid "Rollback & Clean Managed Sections"
+msgstr ""
+
+msgid "Rolled back successfully."
+msgstr ""
+
+msgid "Routing table 108 reserved for IPTV v2; Multi-WAN uses 120-149"
+msgstr ""
+
+msgid "Rule"
+msgstr ""
+
+msgid "Rule ID"
+msgstr ""
+
+msgid "Rule Name"
+msgstr ""
+
+msgid "Running"
+msgstr ""
+
+msgid "SW Offload Fallback"
+msgstr ""
+
+msgid "Safety & Failover Tuning"
+msgstr ""
+
+msgid "Save IP-Set"
+msgstr ""
+
+msgid "Save Pool"
+msgstr ""
+
+msgid "Save Port Bindings"
+msgstr ""
+
+msgid "Save Rule"
+msgstr ""
+
+msgid "Save Service"
+msgstr ""
+
+msgid "Save Settings"
+msgstr ""
+
+msgid "Save failed"
+msgstr ""
+
+msgid "Service"
+msgstr ""
+
+msgid "Service ID"
+msgstr ""
+
+msgid "Service Type"
+msgstr ""
+
+msgid "Services & Port Binding"
+msgstr ""
+
+msgid "Session Mode"
+msgstr ""
+
+msgid "Set Default Pool"
+msgstr ""
+
+msgid "Shared"
+msgstr ""
+
+msgid "Snapshot Backup & Safe Rollback"
+msgstr ""
+
+msgid "Snapshot Ready"
+msgstr ""
+
+msgid "Standby"
+msgstr ""
+
+msgid "Source IP / CIDR"
+msgstr ""
+
+msgid "Source MAC"
+msgstr ""
+
+msgid "State"
+msgstr ""
+
+msgid "Static IP (Router)"
+msgstr ""
+
+msgid "Static IPv4"
+msgstr ""
+
+msgid "Steer LAN Port ->"
+msgstr ""
+
+msgid "Sticky"
+msgstr ""
+
+msgid "Sticky ctmark"
+msgstr ""
+
+msgid "Stopped"
+msgstr ""
+
+msgid "TCP Connect (host:port)"
+msgstr ""
+
+msgid "Tagged Single-Line Multiplexing (<vid>:<bridge_svc>)"
+msgstr ""
+
+msgid "Target"
+msgstr ""
+
+msgid "Target Egress"
+msgstr ""
+
+msgid "Time"
+msgstr ""
+
+msgid "Topology & Ruleset Preview"
+msgstr ""
+
+msgid "Triggered immediate health probe."
+msgstr ""
+
+msgid "Tune active failover thresholds, hardware flow eviction, and snapshot recovery."
+msgstr ""
+
+msgid "Type / Mode"
+msgstr ""
+
+msgid "Unified broadband multi-dial, mixed bridge/router port binding, health failover with hardware flow eviction, and policy steering."
+msgstr ""
+
+msgid "Unknown"
+msgstr ""
+
+msgid "Untagged"
+msgstr ""
+
+msgid "Untagged Role"
+msgstr ""
+
+msgid "Uplink VLAN"
+msgstr ""
+
+msgid "Uplink VLAN ID"
+msgstr ""
+
+msgid "Usable with tunnels"
+msgstr ""
+
+msgid "VOIP"
+msgstr ""
+
+msgid "WAN Services & Hardware Acceleration Status"
+msgstr ""
+
+msgid "WAN Services & Port Binding Matrix"
+msgstr ""
+
+msgid "WAN:"
+msgstr ""
+
+msgid "Weight / Isolation"
+msgstr ""
+
+msgid "Weighted Load Balancing (Sticky)"
+msgstr ""
+
+msgid "Zero-conflict mark mask ready for QoS v2 & DPI"
+msgstr ""
+
+msgid "conntrack CLI is not installed; install conntrack package to enable targeted dead-flow eviction during fake-up failover."
+msgstr ""
+
+msgid "ctmark Bit-Slice Isolation"
+msgstr ""
+
+msgid "entries"
+msgstr ""
+
+msgid "macvlan HW Ready"
+msgstr ""
+
+msgid "macvlan SW Only"
+msgstr ""
+
+msgid "Auto (DHCPv6 / SLAAC)"
+msgstr ""
+
+msgid "Claimed as WAN uplink by:"
+msgstr ""
+
+msgid "Conflicting downstream port binding detected; click Save Port Bindings to clear it."
+msgstr ""
+
+msgid "Default Uplink"
+msgstr ""
+
+msgid "Disabled (IPv4 Only)"
+msgstr ""
+
+msgid "Ethernet Port (WAN Uplink)"
+msgstr ""
+
+msgid "Ethernet WAN selected: this physical port will be automatically detached from br-lan and used for upstream PPPoE / DHCP / Static IP or bridge pass-through. Leave VLAN ID blank for direct untagged upstream devices."
+msgstr ""
+
+msgid "IPv6 Mode"
+msgstr ""
+
+msgid "Optical PON"
+msgstr ""
+
+msgid "Uplink Physical Port"
+msgstr ""
+
+msgid "Uplink Port / VLAN"
+msgstr ""
+
+msgid "WAN Uplink"
+msgstr ""
+
+msgid "auto-detached from br-lan"
+msgstr ""
+
+msgid "Auto (Clone MAC / Hardware for IPTV)"
+msgstr ""
+
+msgid "Broadcast DHCP Flag (-B)"
+msgstr ""
+
+msgid "Clone MAC as Option 61 (01 + MAC)"
+msgstr ""
+
+msgid "Custom Option 61 (Client-ID)"
+msgstr ""
+
+msgid "Custom Option 61 (Hex / ASCII)"
+msgstr ""
+
+msgid "DHCP Option 12 (STB Hostname)"
+msgstr ""
+
+msgid "DHCP Option 55 (Request Options)"
+msgstr ""
+
+msgid "DHCP Option 60 (Raw Hex)"
+msgstr ""
+
+msgid "DHCP Option 60 (Vendor ID ASCII)"
+msgstr ""
+
+msgid "DHCP Option 61 (Client-ID) Mode"
+msgstr ""
+
+msgid "Default Route / Policy Table"
+msgstr ""
+
+msgid "Disable Option 61 (-C)"
+msgstr ""
+
+msgid "Hardware MAC (Bypass DUID)"
+msgstr ""
+
+msgid "Intranet (Main Tbl)"
+msgstr ""
+
+msgid "MAC-Bound IPTV DHCP Presets"
+msgstr ""
+
+msgid "MAC-bound IPTV DHCP: enter the STB MAC in Custom MAC Address above. Option 61 automatically clones that MAC (bypassing OpenWrt DUID), and Default Route / Peer DNS stay off so Option 121/249 IPTV routes never hijack Internet traffic."
+msgstr ""
+
+msgid "Mobile / Generic MAC-DHCP"
+msgstr ""
+
+msgid "STB hostname or * to omit"
+msgstr ""
+
+msgid "Static Routes via DHCP Gateway (CIDR)"
+msgstr ""
+
+msgid "Telecom (CTCIPTV)"
+msgstr ""
+
+msgid "Unicom (CUIPTV)"
+msgstr ""
+
+msgid "Use ISP Peer DNS"
+msgstr ""
+
+msgid "Open IPTV v2"
+msgstr ""
+
+msgid "1. Multi-WAN Pools & Smart Session Persistence"
+msgstr ""
+
+msgid "2. P2P / Multi-Thread Aggregation Synergy"
+msgstr ""
+
+msgid "3. Explicit Policy Steering Rules (Highest Priority)"
+msgstr ""
+
+msgid "4. ISP & Custom CIDR IP-Sets"
+msgstr ""
+
+msgid "Active pool"
+msgstr ""
+
+msgid "Active-standby failover strictly ordered by priority (lowest priority number wins)."
+msgstr ""
+
+msgid "Actual"
+msgstr ""
+
+msgid "Actual Traffic Share"
+msgstr ""
+
+msgid "Add routed WAN services to view distribution balance."
+msgstr ""
+
+msgid "Address / Table"
+msgstr ""
+
+msgid "Aggregate"
+msgstr ""
+
+msgid "Aggregate Total"
+msgstr ""
+
+msgid "Aggregate WAN Throughput"
+msgstr ""
+
+msgid "All Pools"
+msgstr ""
+
+msgid "Any (Src-Only)"
+msgstr ""
+
+msgid "Any LAN Port"
+msgstr ""
+
+msgid "Bandwidth Overflow (Primary-First)"
+msgstr ""
+
+msgid "Blocking (WAN Offline)"
+msgstr ""
+
+msgid "By Connections"
+msgstr ""
+
+msgid "Cleared dynamic session persistence entries."
+msgstr ""
+
+msgid "Click to inspect"
+msgstr ""
+
+msgid "Click to inspect active Smart Session Persistence entries"
+msgstr ""
+
+msgid "Collecting live 2-second samples... Chart populates automatically once Multi-WAN traffic flows."
+msgstr ""
+
+msgid "Combine dynamic sliding-timeout Session Persistence, PCC hash, Bandwidth Overflow, P2P aggregation, and explicit no-leak rules with 0% CPU FE hardware offload."
+msgstr ""
+
+msgid "Compat Disabled"
+msgstr ""
+
+msgid "Configure at least one routed WAN service to render the steering pipeline."
+msgstr ""
+
+msgid "Configured Weight Share"
+msgstr ""
+
+msgid "Configured Weight vs Actual Share"
+msgstr ""
+
+msgid "Continuously steers traffic to the healthy WAN with the lowest EWMA latency (with hysteresis anti-flapping)."
+msgstr ""
+
+msgid "Dashboard Telemetry Interval (seconds)"
+msgstr ""
+
+msgid "Degraded Latency Threshold (ms, 0=off)"
+msgstr ""
+
+msgid "Degraded Loss Threshold (%)"
+msgstr ""
+
+msgid "Destination IP"
+msgstr ""
+
+msgid "Destination IP or Hostname"
+msgstr ""
+
+msgid "Destination Port"
+msgstr ""
+
+msgid "Direct Metric"
+msgstr ""
+
+msgid "Disabled — enable in Policy & Load Balancing"
+msgstr ""
+
+msgid "Downlink (RX) Only"
+msgstr ""
+
+msgid "Downlink RX"
+msgstr ""
+
+msgid "Egress WAN:"
+msgstr ""
+
+msgid "Either Downlink or Uplink"
+msgstr ""
+
+msgid "Enable P2P / Multi-Thread Acceleration (DPI BT Mark + P2P Endpoints)"
+msgstr ""
+
+msgid "FE Hardware Offload (0% CPU)"
+msgstr ""
+
+msgid "Fallback to next rule / default pool"
+msgstr ""
+
+msgid "Filter by Src/Dst IP or WAN..."
+msgstr ""
+
+msgid "Flush Persistence Table"
+msgstr ""
+
+msgid "Follow Main Table (Default)"
+msgstr ""
+
+msgid "Health & Telemetry Daemon (trackd)"
+msgstr ""
+
+msgid "Hit rate"
+msgstr ""
+
+msgid "ID / Speed"
+msgstr ""
+
+msgid "Keep daily web/banking/gaming traffic rock-solid on a Smart Session Persistence pool while automatically bypassing persistence for DPI-identified BT/P2P swarms into a Per-Connection Aggregation pool."
+msgstr ""
+
+msgid "LAN Clients & Rules"
+msgstr ""
+
+msgid "Last telemetry"
+msgstr ""
+
+msgid "Latency Hysteresis (ms)"
+msgstr ""
+
+msgid "Latency RTT"
+msgstr ""
+
+msgid "Live Rate / Util"
+msgstr ""
+
+msgid "Live Total"
+msgstr ""
+
+msgid "Live Traffic Steering Topology"
+msgstr ""
+
+msgid "Loading active Smart Session Persistence table..."
+msgstr ""
+
+msgid "Local / Private Bypass — Routed via Main Table"
+msgstr ""
+
+msgid "Lowest Latency First"
+msgstr ""
+
+msgid "Main Routing Table"
+msgstr ""
+
+msgid "Main Table"
+msgstr ""
+
+msgid "Manage Rules"
+msgstr ""
+
+msgid "Match Criteria"
+msgstr ""
+
+msgid "Match P2P / BT Only"
+msgstr ""
+
+msgid "Matched Packets"
+msgstr ""
+
+msgid "Matched Traffic"
+msgstr ""
+
+msgid "Move Down"
+msgstr ""
+
+msgid "Move Up"
+msgstr ""
+
+msgid "Multi-WAN Pools, P2P Aggregation & Steering Rules"
+msgstr ""
+
+msgid "Multi-WAN Visual Dashboard & Hardware Cockpit"
+msgstr ""
+
+msgid "No IP-Sets defined yet. Add ISP CIDR blocks (e.g. China Telecom / Unicom / Mobile) for destination-based steering."
+msgstr ""
+
+msgid "No active session persistence entries matched."
+msgstr ""
+
+msgid "No policy steering rules defined. All traffic follows the Default Multi-WAN Pool or main routing table."
+msgstr ""
+
+msgid "No pools configured yet. Add a Smart Session Persistence or P2P Aggregation pool."
+msgstr ""
+
+msgid "No routed WAN services with Default Route enabled found. Add WAN services first."
+msgstr ""
+
+msgid "No steering rules configured yet. All traffic follows the Default Multi-WAN Pool."
+msgstr ""
+
+msgid "Nominal Downlink (Mbps, for Overflow/Dashboard)"
+msgstr ""
+
+msgid "Nominal Uplink (Mbps, for Overflow/Dashboard)"
+msgstr ""
+
+msgid "None Detected"
+msgstr ""
+
+msgid "On Offline"
+msgstr ""
+
+msgid "On Target WAN Offline"
+msgstr ""
+
+msgid "Online WANs"
+msgstr ""
+
+msgid "Orchestrator, Telemetry & Transparent Proxy Parameters"
+msgstr ""
+
+msgid "Order"
+msgstr ""
+
+msgid "Overflow Direction"
+msgstr ""
+
+msgid "Overflow Threshold"
+msgstr ""
+
+msgid "Overflow Trigger Utilization (%)"
+msgstr ""
+
+msgid "P2P / Multi-Thread"
+msgstr ""
+
+msgid "P2P / Multi-Thread Aggregation"
+msgstr ""
+
+msgid "P2P acceleration settings saved. Click Apply Now to activate."
+msgstr ""
+
+msgid "PCC Stateless Hash (Src+Dst IP)"
+msgstr ""
+
+msgid "PON & IPTV v2 Coordination"
+msgstr ""
+
+msgid "Per-Connection Weighted (P2P Aggregation)"
+msgstr ""
+
+msgid "Per-Flow ctmark"
+msgstr ""
+
+msgid "Pinned WAN"
+msgstr ""
+
+msgid "Pins all traffic from a LAN client IP to one WAN for maximum stability (ideal for offices and sensitive sessions)."
+msgstr ""
+
+msgid "Pins each (Client IP -> Target IP) to one WAN with sliding timeout renewal (no login/banking drops), while spreading distinct servers & P2P peers across all WANs with zero global rehash on failover."
+msgstr ""
+
+msgid "Policy / Tuning"
+msgstr ""
+
+msgid "Policy Rule Hit Leaderboard"
+msgstr ""
+
+msgid "Pool WAN Members, Priority & Weight Ratio"
+msgstr ""
+
+msgid "Preview Ruleset"
+msgstr ""
+
+msgid "Primary Balanced Pool"
+msgstr ""
+
+msgid "Priority"
+msgstr ""
+
+msgid "Protected (mangle+5 / pref 15000)"
+msgstr ""
+
+msgid "Proxy Outbound Fwmark (Optional Pin)"
+msgstr ""
+
+msgid "Proxy Outbound Target WAN"
+msgstr ""
+
+msgid "REJECTED (Strict No-Leak / All Offline)"
+msgstr ""
+
+msgid "%s Ecosystem & Transparent Proxy Synergy"
+msgstr ""
+
+msgid "Real-Time Multi-WAN Throughput & Latency (2m)"
+msgstr ""
+
+msgid "Real-time multi-line throughput, smart session persistence, P2P aggregation, transparent-proxy harmony, and 0% CPU FE hardware offload."
+msgstr ""
+
+msgid "Recent Failover, Overflow & Probe Events"
+msgstr ""
+
+msgid "Refresh"
+msgstr ""
+
+msgid "Reject"
+msgstr ""
+
+msgid "Remaining TTL"
+msgstr ""
+
+msgid "Reset Counters"
+msgstr ""
+
+msgid "Route & Steering Simulator"
+msgstr ""
+
+msgid "Route Simulator"
+msgstr ""
+
+msgid "Routed via Main Routing Table Metric"
+msgstr ""
+
+msgid "RouterOS-style stateless jhash(src_ip, dst_ip): zero memory footprint for ultra-high concurrency."
+msgstr ""
+
+msgid "Rule counters reset."
+msgstr ""
+
+msgid "Save P2P Synergy"
+msgstr ""
+
+msgid "Select P2P Aggregation Pool..."
+msgstr ""
+
+msgid "Select at least one WAN member for this pool."
+msgstr ""
+
+msgid "Session Persistence HIT"
+msgstr ""
+
+msgid "Session Persistence Table"
+msgstr ""
+
+msgid "Session Persistence Timeout (s)"
+msgstr ""
+
+msgid "Share"
+msgstr ""
+
+msgid "Simulate P2P / BT Traffic"
+msgstr ""
+
+msgid "Simulate Route"
+msgstr ""
+
+msgid "Simulating prerouting policy evaluation..."
+msgstr ""
+
+msgid "Simulation failed"
+msgstr ""
+
+msgid "Skips lower-16-bit proxy marks, TUN interfaces, and Fake-IP 198.18.0.0/15"
+msgstr ""
+
+msgid "Smart Session Persistence"
+msgstr ""
+
+msgid "Smart Session Persistence & Policy Steering"
+msgstr ""
+
+msgid "Smart Session Persistence (Src IP)"
+msgstr ""
+
+msgid "Smart Session Persistence (Src+Dst IP)"
+msgstr ""
+
+msgid "Smart Session Persistence (Src+Dst IP) — Recommended"
+msgstr ""
+
+msgid "Smart Session Persistence Inspector"
+msgstr ""
+
+msgid "Source IP"
+msgstr ""
+
+msgid "Status"
+msgstr ""
+
+msgid "Strict Reject"
+msgstr ""
+
+msgid "Strict Reject (Kill-Switch: never leak to other WAN)"
+msgstr ""
+
+msgid "TTL"
+msgstr ""
+
+msgid "Table 108 reserved for IPTV v2; Multi-WAN uses 120-149"
+msgstr ""
+
+msgid "Total Rate"
+msgstr ""
+
+msgid "Tracked P2P endpoints"
+msgstr ""
+
+msgid "Transparent Proxy Fake-IP Bypass — Handed to Proxy"
+msgstr ""
+
+msgid "Transparent Proxy Zero-Conflict"
+msgstr ""
+
+msgid "Transparent Proxy Zero-Conflict Mode (mangle+5, skip lower-16-bit proxy marks, TUN, Fake-IP 198.18.0.0/15)"
+msgstr ""
+
+msgid "Uplink (TX) Only"
+msgstr ""
+
+msgid "Uplink TX"
+msgstr ""
+
+msgid "Uses the lowest-priority primary WAN until utilization reaches the threshold, then smoothly spills new flows to secondary WANs."
+msgstr ""
+
+msgid "WAN Service"
+msgstr ""
+
+msgid "Weight"
+msgstr ""
+
+msgid "Weighted round-robin per new connection: maximizes multi-WAN bandwidth aggregation for P2P, BT/PT, and multi-thread downloads."
+msgstr ""
+
+msgid "active rules"
+msgstr ""
+
+msgid "202.96.128.86 (blank = auto ISP Peer DNS)"
+msgstr ""
+
+msgid "4. Built-in China ISP CIDR Database"
+msgstr ""
+
+msgid "5 offline ISP CIDR databases"
+msgstr ""
+
+msgid "5. Custom CIDR IP-Sets"
+msgstr ""
+
+msgid "All Categories"
+msgstr ""
+
+msgid "App Catalog, ISP & Split DNS"
+msgstr ""
+
+msgid "Application Signatures & Custom Domains (dnsmasq --nftset)"
+msgstr ""
+
+msgid "Apps:"
+msgstr ""
+
+msgid "Bilibili / Game to Line 1"
+msgstr ""
+
+msgid "CERNET"
+msgstr ""
+
+msgid "Cats:"
+msgstr ""
+
+msgid "China Mobile (CMCC)"
+msgstr ""
+
+msgid "China Telecom (CT)"
+msgstr ""
+
+msgid "China Unicom (CU)"
+msgstr ""
+
+msgid "Combine dynamic sliding-timeout Session Persistence, %d-app & wildcard domain rules with Per-WAN Split DNS, built-in China ISP CIDRs, and P2P aggregation at 0% CPU FE hardware offload."
+msgstr ""
+
+msgid "Custom Destination IP-Set"
+msgstr ""
+
+msgid "Custom Domain Suffixes (one per line, matches subdomains automatically)"
+msgstr ""
+
+msgid "Destination ISP (Built-in CIDR)"
+msgstr ""
+
+msgid "Dom:"
+msgstr ""
+
+msgid "Domain"
+msgstr ""
+
+msgid "Downloading and validating latest BGP/APNIC CIDR prefixes..."
+msgstr ""
+
+msgid "Dynamic Domain IP TTL (s)"
+msgstr ""
+
+msgid "Generated dnsmasq nftset & Per-WAN Split DNS (90-rtl9617c-multiwan.conf)"
+msgstr ""
+
+msgid "IPTV tbl 108"
+msgstr ""
+
+msgid "IPv4 CIDR Entries (overrides built-in baseline for"
+msgstr ""
+
+msgid "ISP CIDR database updated successfully."
+msgstr ""
+
+msgid "ISP CIDR update failed (offline built-in pack remains active)."
+msgstr ""
+
+msgid "ISP Database"
+msgstr ""
+
+msgid "Import Custom CIDR List"
+msgstr ""
+
+msgid "Import failed"
+msgstr ""
+
+msgid "Imported"
+msgstr ""
+
+msgid "Mainland China (CN)"
+msgstr ""
+
+msgid "Manual Import"
+msgstr ""
+
+msgid "Missing"
+msgstr ""
+
+msgid "Multi-WAN Pools, App/Domain Rules & ISP Databases"
+msgstr ""
+
+msgid "No built-in ISP CIDR files found."
+msgstr ""
+
+msgid "No custom IP-Sets defined yet. Use the built-in ISP databases above or add custom CIDR blocks for company/server subnets."
+msgstr ""
+
+msgid "No matching applications."
+msgstr ""
+
+msgid "Offline Built-in"
+msgstr ""
+
+msgid "Offline aggregated China Telecom / Unicom / Mobile / CERNET / Mainland China prefixes ready out of the box. Reference any ISP directly inside a steering rule above; sets load on-demand into nftables interval tables."
+msgstr ""
+
+msgid "PON, IPTV v2 & trackd"
+msgstr ""
+
+msgid "Per-WAN Split DNS"
+msgstr ""
+
+msgid "Per-WAN Split DNS (Prevent Shared CDN IP Collisions)"
+msgstr ""
+
+msgid "Per-WAN Split DNS IPv4 (Anti-Shared-CDN)"
+msgstr ""
+
+msgid "Pick Specific Applications"
+msgstr ""
+
+msgid "Prefixes"
+msgstr ""
+
+msgid "Quick-Select Whole App Categories"
+msgstr ""
+
+msgid "Remove"
+msgstr ""
+
+msgid "Reset"
+msgstr ""
+
+msgid "Save Custom CIDRs"
+msgstr ""
+
+msgid "Search apps by name or domain (e.g. Steam, bilibili)..."
+msgstr ""
+
+msgid "Smart Session Persistence, App Signatures & ISP Steering"
+msgstr ""
+
+msgid "Source"
+msgstr ""
+
+msgid "Split DNS queries"
+msgstr ""
+
+msgid "Update All ISPs Online"
+msgstr ""
+
+msgid "Update Online"
+msgstr ""
+
+msgid "Updated"
+msgstr ""
+
+msgid "Updated / Custom"
+msgstr ""
+
+msgid "Updating ISP CIDR Database"
+msgstr ""
+
+msgid "When targeting a single WAN with Per-WAN Split DNS enabled, dnsmasq resolves these domains directly via that WAN's ISP DNS so Telecom/Unicom/Mobile CDN edge IPs stay physically separated with 0% CPU FE hardware offload."
+msgstr ""
+
+msgid "apps (Built-in)"
+msgstr ""
+
+msgid "apps (QoS v2)"
+msgstr ""
+
+msgid "cached IPs"
+msgstr ""
+
+msgid "prefixes"
+msgstr ""
+
+msgid "prefixes for"
+msgstr ""
+
+msgid "/24 Banned · TTL 60s · Kill-Switch Shielded"
+msgstr ""
+
+msgid "1D-TCN 6s Congestion Forecaster & CBF Safety Shield"
+msgstr ""
+
+msgid "6s Risk"
+msgstr ""
+
+msgid "Action"
+msgstr ""
+
+msgid "Active Protection"
+msgstr ""
+
+msgid "Added to self-learning exclusion list:"
+msgstr ""
+
+msgid "Affected Rules"
+msgstr ""
+
+msgid "All autonomous decisions use bounded TTL nftables dynamic sets and are strictly subordinate to your explicit Policy Steering rules (human-in-the-loop override)."
+msgstr ""
+
+msgid "Auto-Learned Decisions"
+msgstr ""
+
+msgid "Auto-Learning On"
+msgstr ""
+
+msgid "Auto-Learning Paused"
+msgstr ""
+
+msgid "Autonomous Self-Learning & 1D-TCN Congestion Forecaster"
+msgstr ""
+
+msgid "Autonomous Self-Learning, 1D-TCN & Human-in-the-Loop Discovery"
+msgstr ""
+
+msgid "CBF Shield Active [0.25x–1.50x]"
+msgstr ""
+
+msgid "Circuit Breaker Fallback"
+msgstr ""
+
+msgid "Clear Learned"
+msgstr ""
+
+msgid "Cleared all autonomous learned sets."
+msgstr ""
+
+msgid "Creates a highest-priority explicit rule at the top of Policy Steering. Explicit rules always override autonomous self-learning."
+msgstr ""
+
+msgid "Default Pool"
+msgstr ""
+
+msgid "Destination IP / Subnet"
+msgstr ""
+
+msgid "Discovered Domain / App"
+msgstr ""
+
+msgid "Domain Suffix (preferred)"
+msgstr ""
+
+msgid "Enable Autonomous Self-Learning Engine (Master Switch)"
+msgstr ""
+
+msgid "Exclude IP"
+msgstr ""
+
+msgid "Excluded Shared CDN IP:"
+msgstr ""
+
+msgid "Flows / Traffic"
+msgstr ""
+
+msgid "Human Override"
+msgstr ""
+
+msgid "Ignore"
+msgstr ""
+
+msgid "Ignored"
+msgstr ""
+
+msgid "L1 · Auto-Promote Clean Non-CDN /24 Subnets (>=3 nodes in 10m -> 6h TTL)"
+msgstr ""
+
+msgid "L1 · DPI Incremental DoH/SNI Backfill & Shared CDN IP Collision Guard (bans /24 & shrinks TTL to 60s on shared CDN IPs)"
+msgstr ""
+
+msgid "L2 · Elephant Multi-Thread Download Auto-Aggregation (>=4 flows & >=2 MiB -> P2P Pool, Finance/Banking Excluded)"
+msgstr ""
+
+msgid "L3 · Active Low-Budget Hot-/24 RTT WAN Affinity Probing (<=3 probes/min, >15ms advantage × 2 wins -> 24h TTL)"
+msgstr ""
+
+msgid "L3 · Idle-Time L2-Anchored Self-Supervised Fine-Tuning (runs only when 1m CPU load < 0.35, RAM-only ring buffer)"
+msgstr ""
+
+msgid "L3 · Pure-C11 Pretrained 1D-TCN 6s Congestion Forecaster (362 params, CBF shield [0.25x–1.50x], 10% deadband, MAE circuit breaker)"
+msgstr ""
+
+msgid "Learned IP / Subnet"
+msgstr ""
+
+msgid "Learning Settings"
+msgstr ""
+
+msgid "Live DPI Discovery"
+msgstr ""
+
+msgid "No Routed WAN Available"
+msgstr ""
+
+msgid "No Shared CDN IP collisions detected in the last 30 minutes."
+msgstr ""
+
+msgid "No active autonomous decisions yet. As traffic flows through DPI, DoH IPs, safe /24 subnets, P2P endpoints, and low-latency paths appear here transparently."
+msgstr ""
+
+msgid "No domains or IPs excluded from self-learning."
+msgstr ""
+
+msgid "No live DPI flows discovered yet (requires rtl9617c-dpi kernel module)."
+msgstr ""
+
+msgid "Observed Root Domains"
+msgstr ""
+
+msgid "Or Destination IP / CIDR"
+msgstr ""
+
+msgid "Pin"
+msgstr ""
+
+msgid "Pin Permanent Rule"
+msgstr ""
+
+msgid "Pin Rule"
+msgstr ""
+
+msgid "Pin as Permanent Explicit Rule (Human Override)"
+msgstr ""
+
+msgid "Pinned permanent explicit rule:"
+msgstr ""
+
+msgid "Pretrained 1D-TCN ready — add routed WANs and enable orchestrator to forecast per-WAN congestion."
+msgstr ""
+
+msgid "Reason"
+msgstr ""
+
+msgid "Reset 1D-TCN"
+msgstr ""
+
+msgid "Reset 1D-TCN weights to pretrained base."
+msgstr ""
+
+msgid "Routing Status"
+msgstr ""
+
+msgid "SGD"
+msgstr ""
+
+msgid "Samples"
+msgstr ""
+
+msgid "Self-Learning Exclusion List (Never Auto-Learned)"
+msgstr ""
+
+msgid "Self-Learning Exclusion List (domains, IPs or /24 CIDRs, one per line)"
+msgstr ""
+
+msgid "Shared CDN"
+msgstr ""
+
+msgid "Shared CDN & Exclusions"
+msgstr ""
+
+msgid "Shared CDN Alerts"
+msgstr ""
+
+msgid "Shared CDN Guard: when one IP serves multiple distinct root domains across different rules, /24 promotion is automatically blocked, TTL shrinks to 60s, and strict-reject kill-switches skip that IP. For multi-domain Cloudflare Anycast collisions on the same host, use Per-WAN Split DNS or OpenClash Fake-IP."
+msgstr ""
+
+msgid "Shared CDN IP"
+msgstr ""
+
+msgid "Type"
+msgstr ""
+
+msgid "Warming up..."
+msgstr ""
+
+msgid "(No policy routing tables active)"
+msgstr ""
+
+msgid "(table inet rtl9617c_mwan not loaded)"
+msgstr ""
+
+msgid "+ Add Routing Rule"
+msgstr ""
+
+msgid "0% CPU Offload"
+msgstr ""
+
+msgid "1. Choose Your Multi-WAN Scenario"
+msgstr ""
+
+msgid "1. Rule Name"
+msgstr ""
+
+msgid "2. Route Via Broadband Line"
+msgstr ""
+
+msgid "24 Hours Trial"
+msgstr ""
+
+msgid "3 Days Trial (Rec.)"
+msgstr ""
+
+msgid "3. Custom App & Device Routing Rules"
+msgstr ""
+
+msgid "3. If Selected Line Goes Offline"
+msgstr ""
+
+msgid "7 Days Trial"
+msgstr ""
+
+msgid "ASIC Hardware Acceleration"
+msgstr ""
+
+msgid "Activate This Scene"
+msgstr ""
+
+msgid "Active Scenario & Auto-Pilot"
+msgstr ""
+
+msgid "Active · Auto-Classify"
+msgstr ""
+
+msgid "Active-Standby Failover"
+msgstr ""
+
+msgid "Add Broadband Lines →"
+msgstr ""
+
+msgid "Advanced Match Options (ISP, Ports, Split DNS)"
+msgstr ""
+
+msgid "Application / Domain & Probe Target"
+msgstr ""
+
+msgid "Apply Changes Now"
+msgstr ""
+
+msgid "Apply immediately after import (when orchestrator is enabled)"
+msgstr ""
+
+msgid "Apply scene failed"
+msgstr ""
+
+msgid "Applying Scene Preset"
+msgstr ""
+
+msgid "Auto Fallback"
+msgstr ""
+
+msgid "Auto-Classify & Steer Winners (Recommended)"
+msgstr ""
+
+msgid "Auto-Pilot Off"
+msgstr ""
+
+msgid "Auto-Pilot On"
+msgstr ""
+
+msgid "Auto-Pilot Smart Trial & Auto-Classification"
+msgstr ""
+
+msgid "Auto-Pilot Smart Trial & Auto-Classification Tuning"
+msgstr ""
+
+msgid "Auto-Pilot Trial Rules (Editable Fine-Tune)"
+msgstr ""
+
+msgid "Auto-Pilot is actively observing DPI apps & domains. As traffic runs across your WANs, multi-line TCP handshake RTT comparisons will appear here automatically."
+msgstr ""
+
+msgid "Auto-Pilot settings saved."
+msgstr ""
+
+msgid "Auto-Pilot smart trial & auto-classification enabled."
+msgstr ""
+
+msgid "Auto-Pilot trial window updated."
+msgstr ""
+
+msgid "Auto-Pilot turned off. Saved trial results remain available for export and manual fine-tuning."
+msgstr ""
+
+msgid "Auto-Routed"
+msgstr ""
+
+msgid "Automatically monitors EWMA latency across all online broadband lines and dynamically routes gaming & general traffic via the lowest-ping path."
+msgstr ""
+
+msgid "Automatically steers Telecom, Unicom, Mobile & CERNET destinations out their matching broadband line, balancing all remaining traffic cleanly."
+msgstr ""
+
+msgid "Automatically switch back when primary recovers"
+msgstr ""
+
+msgid "Avg Saved"
+msgstr ""
+
+msgid "Awaiting multi-WAN TCP RTT samples..."
+msgstr ""
+
+msgid "Broadband Lines Online"
+msgstr ""
+
+msgid "CCIE Data-Plane Pipeline & Live Kernel Inspector"
+msgstr ""
+
+msgid "Categories:"
+msgstr ""
+
+msgid "Change Scenario"
+msgstr ""
+
+msgid "Change Scenario →"
+msgstr ""
+
+msgid "Classification Action Mode"
+msgstr ""
+
+msgid "Click \"Inspect Live Kernel\" to query real-time ip rules, policy routing tables 120–149, nftables table counters, and 8-stage packet pipeline telemetry."
+msgstr ""
+
+msgid "Completed multi-WAN TCP probe round ("
+msgstr ""
+
+msgid "Confidence"
+msgstr ""
+
+msgid "Configure multi-WAN TCP handshake trial parameters, minimum samples, latency advantage threshold, and max managed rules. Turning off Auto-Pilot stops live Tier-3a steering immediately while preserving /etc/rtl9617c-multiwan/autopilot.json for export and manual fine-tuning."
+msgstr ""
+
+msgid "Consumer Scene Mode · Multi-Broadband Overview"
+msgstr ""
+
+msgid "Consumer Scene Mode · Smart Multi-WAN"
+msgstr ""
+
+msgid "Continuous Auto"
+msgstr ""
+
+msgid "Continuous optimization mode"
+msgstr ""
+
+msgid "Continuously picks the lowest-latency healthy broadband line with anti-flapping hysteresis and prioritizes gaming traffic automatically."
+msgstr ""
+
+msgid "Copied to clipboard."
+msgstr ""
+
+msgid "Copy"
+msgstr ""
+
+msgid "Current:"
+msgstr ""
+
+msgid "Custom Pro Topology"
+msgstr ""
+
+msgid "Destination ISP Network"
+msgstr ""
+
+msgid "Destination Ports (TCP/UDP)"
+msgstr ""
+
+msgid "Device"
+msgstr ""
+
+msgid "Download"
+msgstr ""
+
+msgid "Download File"
+msgstr ""
+
+msgid "Dual ISP"
+msgstr ""
+
+msgid "Edit Traffic Rule"
+msgstr ""
+
+msgid "Enable Auto-Pilot Smart Trial & Auto-Classification"
+msgstr ""
+
+msgid "Enable Auto-Pilot to trial-run your frequent apps & domains across WANs and automatically steer each one to the faster, lower-latency line. Even if you turn it off later, results remain exportable for manual fine-tuning."
+msgstr ""
+
+msgid "Enable BT / Multi-Thread Download Bandwidth Aggregation"
+msgstr ""
+
+msgid "Even when Auto-Pilot is turned off, all persisted trial classifications remain exportable here. Edit targets, domains, or failover behavior freely and re-import as explicit rules."
+msgstr ""
+
+msgid "Excluded"
+msgstr ""
+
+msgid "Excluded from Auto-Pilot:"
+msgstr ""
+
+msgid "Export"
+msgstr ""
+
+msgid "Export Auto-Pilot Rules"
+msgstr ""
+
+msgid "Export Config"
+msgstr ""
+
+msgid "Export Configuration & Auto-Pilot Rules"
+msgstr ""
+
+msgid "Export Scope"
+msgstr ""
+
+msgid "Export failed"
+msgstr ""
+
+msgid "Export for Fine-Tune"
+msgstr ""
+
+msgid "Fail"
+msgstr ""
+
+msgid "Failover Behavior"
+msgstr ""
+
+msgid "Format"
+msgstr ""
+
+msgid "Full Multi-WAN Policy (Pools, Rules, IP-Sets & Auto-Pilot)"
+msgstr ""
+
+msgid "Gaming & Low-Latency First"
+msgstr ""
+
+msgid "General / Balanced Only"
+msgstr ""
+
+msgid "Generating export..."
+msgstr ""
+
+msgid "Generating pools, rules and applying to kernel data plane..."
+msgstr ""
+
+msgid "Go to WAN Services →"
+msgstr ""
+
+msgid "High Avail."
+msgstr ""
+
+msgid "IP-sets"
+msgstr ""
+
+msgid "ISP-Aware Direct Routing"
+msgstr ""
+
+msgid "Import"
+msgstr ""
+
+msgid "Import Fine-Tuned JSON"
+msgstr ""
+
+msgid "Import Fine-Tuned JSON Configuration"
+msgstr ""
+
+msgid "Import Mode"
+msgstr ""
+
+msgid "Import Rules"
+msgstr ""
+
+msgid "Inspect Live Kernel"
+msgstr ""
+
+msgid "Interface Mode"
+msgstr ""
+
+msgid "JSON (Editable & Re-Importable)"
+msgstr ""
+
+msgid "JSON Content"
+msgstr ""
+
+msgid "Keeps daily web, banking & gaming rock-solid with Smart Session Persistence while automatically aggregating BT/multi-thread downloads across all lines."
+msgstr ""
+
+msgid "Latency"
+msgstr ""
+
+msgid "Line Load"
+msgstr ""
+
+msgid "Live Combined Throughput"
+msgstr ""
+
+msgid "Live broadband speeds, visual traffic flow, automatic app trial optimization, and zero-CPU ASIC hardware acceleration at a glance."
+msgstr ""
+
+msgid "Live nftables Table"
+msgstr ""
+
+msgid "Load Local JSON File"
+msgstr ""
+
+msgid "Loading export..."
+msgstr ""
+
+msgid "Loss"
+msgstr ""
+
+msgid "Low Ping"
+msgstr ""
+
+msgid "Manual Rule"
+msgstr ""
+
+msgid "Match App Categories (Optional)"
+msgstr ""
+
+msgid "Match Specific Apps (%d in catalog)"
+msgstr ""
+
+msgid "Match Website Domains (Optional)"
+msgstr ""
+
+msgid "Matched Apps / Devices"
+msgstr ""
+
+msgid "Max Auto-Classified Items"
+msgstr ""
+
+msgid "Measures real multi-WAN TCP handshake RTT & reliability for your frequent apps/domains (works even when ICMP ping is blocked), skips Shared CDN collisions, and automatically classifies winners to the optimal WAN. Turning it off preserves all trial results for export & manual fine-tuning."
+msgstr ""
+
+msgid "Merge Rules Only (Fine-Tuned Auto-Pilot / Custom Rules)"
+msgstr ""
+
+msgid "Min Latency Advantage (ms)"
+msgstr ""
+
+msgid "Min Samples Per WAN"
+msgstr ""
+
+msgid "Multi-Broadband Live Status & Smart Auto-Pilot"
+msgstr ""
+
+msgid "Multi-WAN Orchestrator Active"
+msgstr ""
+
+msgid "Multi-WAN Scenarios & Auto-Pilot Steering"
+msgstr ""
+
+msgid "Multi-WAN TCP RTT · Jitter · OK/Total · Score"
+msgstr ""
+
+msgid "Need custom Multi-WAN pools, PCC/Overflow algorithms, China ISP CIDR updates, or raw IP-Sets?"
+msgstr ""
+
+msgid "No active routed WAN services found yet. Add your broadband lines in Services & Port Binding first."
+msgstr ""
+
+msgid "No broadband lines configured yet."
+msgstr ""
+
+msgid "No custom routing rules yet. Your chosen Scenario & Auto-Pilot handle all traffic automatically — add a rule only when you want to pin a specific app, website, or device to one broadband line."
+msgstr ""
+
+msgid "No matching app found."
+msgstr ""
+
+msgid "OpenWrt UCI Config Snippet"
+msgstr ""
+
+msgid "Optional: LAN device IP (e.g. 192.168.2.50)"
+msgstr ""
+
+msgid "Optional: Specific LAN Device IP"
+msgstr ""
+
+msgid "Optional: one domain per line, e.g. bilibili.com, steampowered.com"
+msgstr ""
+
+msgid "Overflow Trigger Load:"
+msgstr ""
+
+msgid "Paste an exported JSON configuration (or pick a .json file) after fine-tuning targets, domains, or pools. Every rule is strictly validated before touching UCI."
+msgstr ""
+
+msgid "Paused · Exportable"
+msgstr ""
+
+msgid "Pending"
+msgstr ""
+
+msgid "Per-WAN Split DNS (Prevents Shared CDN Collision)"
+msgstr ""
+
+msgid "Pick a ready-made multi-broadband scenario in one click, let Auto-Pilot trial-run and steer apps to the fastest line, or pin favorite apps & devices effortlessly."
+msgstr ""
+
+msgid "Policy Tables (120–149)"
+msgstr ""
+
+msgid "Port"
+msgstr ""
+
+msgid "Primary Bandwidth Overflow"
+msgstr ""
+
+msgid "Primary Broadband Line:"
+msgstr ""
+
+msgid "Primary Line:"
+msgstr ""
+
+msgid "Prioritizes your main broadband line until load hits the threshold (e.g. 80%), then smoothly overflows new connections onto backup lines."
+msgstr ""
+
+msgid "Pro Mode"
+msgstr ""
+
+msgid "%s Pro Mode · Optical Gateway Control Plane"
+msgstr ""
+
+msgid "Pro Mode · Policy Engine & Data Plane"
+msgstr ""
+
+msgid "Probe"
+msgstr ""
+
+msgid "Probe failed"
+msgstr ""
+
+msgid "Probe requires >= 2 online WANs"
+msgstr ""
+
+msgid "Probes"
+msgstr ""
+
+msgid "Promote"
+msgstr ""
+
+msgid "Promote All to Rules"
+msgstr ""
+
+msgid "Promote failed"
+msgstr ""
+
+msgid "Promoted"
+msgstr ""
+
+msgid "Promoted rule:"
+msgstr ""
+
+msgid "Promoted to permanent rule:"
+msgstr ""
+
+msgid "Quick Add Traffic Rule"
+msgstr ""
+
+msgid "Ready:"
+msgstr ""
+
+msgid "Real-time multi-line throughput, smart session persistence, P2P aggregation, 8-stage kernel pipeline inspector, 1D-TCN forecasting, and 0% CPU FE hardware offload."
+msgstr ""
+
+msgid "Recommended"
+msgstr ""
+
+msgid "Refresh Kernel State"
+msgstr ""
+
+msgid "Replace All Pools, Rules & IP-Sets (Full Policy Restore)"
+msgstr ""
+
+msgid "Reset Auto-Pilot trial history."
+msgstr ""
+
+msgid "Reset Trial"
+msgstr ""
+
+msgid "Routes all traffic via your chosen primary broadband line and switches seamlessly to backup lines within seconds if the primary drops or fake-ups."
+msgstr ""
+
+msgid "Save Auto-Pilot"
+msgstr ""
+
+msgid "Scene Mode"
+msgstr ""
+
+msgid "Scene activated:"
+msgstr ""
+
+msgid "Search %d apps (e.g. WeChat, Bilibili, Steam, Honor of Kings)..."
+msgstr ""
+
+msgid "Shared CDN Guarded"
+msgstr ""
+
+msgid "Smart Balanced + Aggregation"
+msgstr ""
+
+msgid "Smart Spill"
+msgstr ""
+
+msgid "Software"
+msgstr ""
+
+msgid "Standby — Enable to Activate"
+msgstr ""
+
+msgid "Strict No-Leak"
+msgstr ""
+
+msgid "Strict No-Leak (Block traffic if line is offline)"
+msgstr ""
+
+msgid "Switch to Pro Mode →"
+msgstr ""
+
+msgid "Switch to backup WAN smoothly (Recommended)"
+msgstr ""
+
+msgid "TCP Probe Budget (targets/min)"
+msgstr ""
+
+msgid "Target Broadband"
+msgstr ""
+
+msgid "Tier 3a · @mwan_ap_<wan> + Split DNS · Subordinated to Explicit Rules"
+msgstr ""
+
+msgid "Toggle Auto-Pilot"
+msgstr ""
+
+msgid "Tracked"
+msgstr ""
+
+msgid "Trial & Recommend Only (Manual Promote / Export)"
+msgstr ""
+
+msgid "Trial Progress"
+msgstr ""
+
+msgid "Trial Window Hours (0 = Continuous)"
+msgstr ""
+
+msgid "Trialing"
+msgstr ""
+
+msgid "Trialing (Suggest Only)"
+msgstr ""
+
+msgid "Type an app name above to pick individual apps, or select category pills above."
+msgstr ""
+
+msgid "Upload"
+msgstr ""
+
+msgid "Validate & Import"
+msgstr ""
+
+msgid "Winner / Gain"
+msgstr ""
+
+msgid "You have saved changes that are not yet active in the kernel data plane."
+msgstr ""
+
+msgid "apps"
+msgstr ""
+
+msgid "e.g. Work Laptop or Gaming -> Telecom"
+msgstr ""
+
+msgid "entries into editable explicit rules."
+msgstr ""
+
+msgid "hardware-accelerated flows"
+msgstr ""
+
+msgid "ip -4/-6 rule"
+msgstr ""
+
+msgid "items"
+msgstr ""
+
+msgid "left"
+msgstr ""
+
+msgid "nftables Active"
+msgstr ""
+
+msgid "nftables Idle"
+msgstr ""
+
+msgid "pkts"
+msgstr ""
+
+msgid "pools"
+msgstr ""
+
+msgid "routed"
+msgstr ""
+
+msgid "rules"
+msgstr ""
+
+msgid "sets"
+msgstr ""
+
+msgid "targets"
+msgstr ""
+
+msgid "window complete"
+msgstr ""
+
+msgid "Adopt into Multi-WAN"
+msgstr ""
+
+msgid "Already configured a broadband line in Network -> Interfaces? Use One-Click Bind to bring it into Multi-WAN with zero PPPoE/DHCP drop, without touching /etc/config/network."
+msgstr ""
+
+msgid "Bind Existing Broadband →"
+msgstr ""
+
+msgid "Bind Existing OpenWrt Interface (Zero-Drop)"
+msgstr ""
+
+msgid "Bound OpenWrt Interface"
+msgstr ""
+
+msgid "Bound existing interface"
+msgstr ""
+
+msgid "Bound →"
+msgstr ""
+
+msgid "Click Apply Now to activate routing policies."
+msgstr ""
+
+msgid "Click Apply Now to switch over."
+msgstr ""
+
+msgid "Configuration saved, but Orchestrator is still in Standby (disabled). Click Enable & Apply in Cockpit or Settings to activate."
+msgstr ""
+
+msgid "Confirm Import"
+msgstr ""
+
+msgid "Detected Existing OpenWrt Broadband Interfaces"
+msgstr ""
+
+msgid "Detected existing OpenWrt WAN interface(s):"
+msgstr ""
+
+msgid "Device / VLAN"
+msgstr ""
+
+msgid "Import Existing Broadband as Managed Line"
+msgstr ""
+
+msgid "Import as Managed"
+msgstr ""
+
+msgid "Imported →"
+msgstr ""
+
+msgid "Interface"
+msgstr ""
+
+msgid "Live IP / Gateway"
+msgstr ""
+
+msgid "Multi-WAN configuration applied (zero-disruption, existing WANs stayed online)."
+msgstr ""
+
+msgid "Native"
+msgstr ""
+
+msgid "No unmanaged OpenWrt WAN interface detected"
+msgstr ""
+
+msgid "Not in wan zone"
+msgstr ""
+
+msgid "One-Click Bind (Zero-Drop)"
+msgstr ""
+
+msgid "Operation failed"
+msgstr ""
+
+msgid "Protocol / State"
+msgstr ""
+
+msgid "This copies dial settings (VLAN, PPPoE/DHCP/Static credentials) from OpenWrt interface"
+msgstr ""
+
+msgid "Unbind"
+msgstr ""
+
+msgid "Zero-disruption binding: keeps your existing OpenWrt interface intact without dropping PPPoE/DHCP or altering /etc/config/network. Multi-WAN mirrors its live routes into an isolated policy table for failover, load balancing, Auto-Pilot, and port steering."
+msgstr ""
+
+msgid "as managed service"
+msgstr ""
+
+msgid "bind them with one click (zero-drop) in WAN Services & Port Binding first."
+msgstr ""
+
+msgid "detected"
+msgstr ""
+
+msgid "into Multi-WAN. When you click Apply Now, the original native interface will be temporarily disabled to avoid duplicate dial conflicts (automatically restored on Rollback). Use this only when you need same-VLAN L2 bridge pass-through; otherwise Zero-Drop Bind is recommended."
+msgstr ""
+
+msgid "replaces"
+msgstr ""
+
+msgid "zero-drop"
+msgstr ""
+
+msgid "Edit Native"
+msgstr ""
+
+msgid "Edit Native OpenWrt WAN"
+msgstr ""
+
+msgid "Edits native /etc/config/network directly without enabling Multi-WAN or altering LAN ports or the firewall. Saving reloads this interface."
+msgstr ""
+
+msgid "Firewall"
+msgstr ""
+
+msgid "Interfaces / VLAN / Bridge"
+msgstr ""
+
+msgid "Manage single or multiple broadband lines, compile safe bridges, VLANs, isolated ports, and macvlan stacks without conflicting with IPTV v2 or hardware multicast."
+msgstr ""
+
+msgid "Manual"
+msgstr ""
+
+msgid "Multi-WAN Orchestrator is currently in Standby (disabled). Click Enable & Apply to activate your configured services and port bindings."
+msgstr ""
+
+msgid "Native interface"
+msgstr ""
+
+msgid "Need custom VLANs, bridges, IPv6 PD, or firewall zones? Open native OpenWrt settings:"
+msgstr ""
+
+msgid "Off"
+msgstr ""
+
+msgid "PPPoE IPv6 Negotiation"
+msgstr ""
+
+msgid "Save & Reload Interface"
+msgstr ""
+
+msgid "Single-WAN users can click Edit Native to modify OpenWrt WAN settings directly without enabling Multi-WAN. To add failover, load balancing, or port steering, use One-Click Bind (zero PPPoE/DHCP drop)."
+msgstr ""
+
+msgid "Static Address"
+msgstr ""
+
+msgid "WAN Device"
+msgstr ""
+
+msgid "saved and reloading."
+msgstr ""
+
+msgid "1. Failover Sensitivity"
+msgstr ""
+
+msgid "2. Everyday Switches"
+msgstr ""
+
+msgid "3. Config Backup & Safe Rollback"
+msgstr ""
+
+msgid "Auto-Failback to Primary WAN"
+msgstr ""
+
+msgid "Auto-Pilot Smart App Optimization"
+msgstr ""
+
+msgid "Auto-Pilot updated."
+msgstr ""
+
+msgid "Automatically move traffic back to your primary broadband once it recovers."
+msgstr ""
+
+msgid "Automatically trial apps across WANs and steer them to the lower-latency line."
+msgstr ""
+
+msgid "Back up or restore your Multi-WAN configuration anytime, or roll back to the automatic pre-apply snapshot to restore your original LAN ports and firewall."
+msgstr ""
+
+msgid "Balanced (Recommended)"
+msgstr ""
+
+msgid "Check every %ds · Timeout %ds · Switch after %d misses (~%ds) · Recover after %d hits"
+msgstr ""
+
+msgid "Check every 10s and switch after 4 misses (~40s). Absorbs brief ISP hiccups on jittery lines."
+msgstr ""
+
+msgid "Check every 3s and switch after 2 misses (~6s). Best for gaming, live streaming, and voice calls."
+msgstr ""
+
+msgid "Check every 5s and switch after 3 misses (~15s). Ideal for daily home use without false switches."
+msgstr ""
+
+msgid "Conservative"
+msgstr ""
+
+msgid "Consumer Scene Mode · Failover & Backup"
+msgstr ""
+
+msgid "Custom (Pro)"
+msgstr ""
+
+msgid "Custom Pro Timers"
+msgstr ""
+
+msgid "Failover Sensitivity & Safe Backup"
+msgstr ""
+
+msgid "Failover sensitivity saved. Click Apply Now to activate."
+msgstr ""
+
+msgid "Fast Failover"
+msgstr ""
+
+msgid "Import Config"
+msgstr ""
+
+msgid "Master switch for multi-broadband load balancing, failover, and policy steering."
+msgstr ""
+
+msgid "Multi-WAN & Service Orchestrator"
+msgstr ""
+
+msgid "Need custom probe timers, optical uplink device, proxy outbound fwmark pinning, 1D-TCN self-learning knobs, or Auto-Pilot thresholds?"
+msgstr ""
+
+msgid "Orchestrator Enabled"
+msgstr ""
+
+msgid "Pick how quickly traffic switches when a line drops, toggle everyday protections, or back up and roll back your network safely."
+msgstr ""
+
+msgid "Prevent routing loops with OpenClash, PassWall, or Sing-box (skips proxy marks & Fake-IP)."
+msgstr ""
+
+msgid "Pro Mode · Safety, AI Engine & Failover Tuning"
+msgstr ""
+
+msgid "Rollback to Original Network"
+msgstr ""
+
+msgid "Save Sensitivity"
+msgstr ""
+
+msgid "Select a sensitivity profile above, or edit custom timers in Pro Mode."
+msgstr ""
+
+msgid "Setting saved. Click Apply Now to activate changes."
+msgstr ""
+
+msgid "Transparent Proxy Compatibility"
+msgstr ""
+
+msgid "Tune active failover thresholds, hardware flow eviction, 1D-TCN self-learning, Auto-Pilot trial budgets, and snapshot recovery."
+msgstr ""
+
+msgid "~15s"
+msgstr ""
+
+msgid "~40s"
+msgstr ""
+
+msgid "~6s"
+msgstr ""
+
+msgid "32-bit Conntrack / Fwmark Isolation Register"
+msgstr ""
+
+msgid "362 params (1.4 KB), CBF safety shield [0.25x–1.50x], 10% deadband, and rolling MAE circuit breaker."
+msgstr ""
+
+msgid "8-Stage Data-Plane Pipeline & Bitmask Isolation"
+msgstr ""
+
+msgid "<=3 probes/min; promotes winning WAN on >15ms advantage across 2 consecutive wins (24h TTL)."
+msgstr ""
+
+msgid "AI & 1D-TCN Engine"
+msgstr ""
+
+msgid "AI & Self-Learning"
+msgstr ""
+
+msgid "Active Low-Budget Hot-/24 RTT WAN Affinity Probing"
+msgstr ""
+
+msgid "All Events"
+msgstr ""
+
+msgid "Allow Binding All Physical LAN Ports Away from br-lan"
+msgstr ""
+
+msgid "Auto-Enlist Managed WANs into Firewall WAN Zone"
+msgstr ""
+
+msgid "Auto-Pilot & /24 Affinity"
+msgstr ""
+
+msgid "Auto-Pilot Matrix"
+msgstr ""
+
+msgid "Auto-Pilot Tuning"
+msgstr ""
+
+msgid "Auto-Promote Clean Non-CDN /24 Subnets"
+msgstr ""
+
+msgid "Automatically Switch Back on Primary WAN Recovery"
+msgstr ""
+
+msgid "Automatically bind mwan_* interfaces into firewall wan zone on apply."
+msgstr ""
+
+msgid "Bans /24 promotion and shrinks TTL to 60s when a single IP serves multiple distinct root domains."
+msgstr ""
+
+msgid "Bypassed"
+msgstr ""
+
+msgid "Click Refresh Kernel State to load live kernel tables."
+msgstr ""
+
+msgid "Computed Timers · Check every %ds (timeout %ds) · Failover after ~%ds (%d misses) · Failback after ~%ds (%d hits)"
+msgstr ""
+
+msgid "Control Plane & Proxy"
+msgstr ""
+
+msgid "Controls L1 DPI backfill, L2 elephant P2P promotion, and L3 1D-TCN forecasting."
+msgstr ""
+
+msgid "Copy JSON"
+msgstr ""
+
+msgid "Copy Log"
+msgstr ""
+
+msgid "Copy Output"
+msgstr ""
+
+msgid "DPI Incremental DoH/SNI Backfill & Shared CDN IP Collision Guard"
+msgstr ""
+
+msgid "Dangerous override: disables anti-lockout guard and may lock out WebUI if misconfigured."
+msgstr ""
+
+msgid "Data-Plane & Kernel"
+msgstr ""
+
+msgid "Effective Global UCI State"
+msgstr ""
+
+msgid "Elephant Multi-Thread Download Auto-Aggregation"
+msgstr ""
+
+msgid "Enter a 5-tuple or domain and click Trace Packet to inspect live prerouting mark, table, and policy match."
+msgstr ""
+
+msgid "Evaluated top-to-bottom before P2P, Auto-Pilot & Pools"
+msgstr ""
+
+msgid "Event Audit Log"
+msgstr ""
+
+msgid "Evict Failed WAN Conntrack & FE Hardware Flows"
+msgstr ""
+
+msgid "Explicit Rules"
+msgstr ""
+
+msgid "Explicit Steering Rules"
+msgstr ""
+
+msgid "Failover / Online"
+msgstr ""
+
+msgid "Filter rules by name, IP, domain, ISP, or target..."
+msgstr ""
+
+msgid "Flush dead conntrack and FE hardware flowtable entries during fake-up failover to prevent blackholes."
+msgstr ""
+
+msgid "Highest Priority"
+msgstr ""
+
+msgid "ISP CIDR & IP-Sets"
+msgstr ""
+
+msgid "Idle-Time L2-Anchored Self-Supervised Fine-Tuning"
+msgstr ""
+
+msgid "Inline Packet Route Tracer"
+msgstr ""
+
+msgid "Live Kernel Routing & nftables Inspector"
+msgstr ""
+
+msgid "Loading live kernel pipeline telemetry..."
+msgstr ""
+
+msgid "Master control-plane switch for trackd health daemon, policy routing tables 120–149, and inet rtl9617c_mwan."
+msgstr ""
+
+msgid "NOC Failover, Overflow & Probe Audit Stream"
+msgstr ""
+
+msgid "No failover events recorded for this filter."
+msgstr ""
+
+msgid "No rules matched your filter."
+msgstr ""
+
+msgid "Overflow / Degraded"
+msgstr ""
+
+msgid "P2P / BT Aggregation"
+msgstr ""
+
+msgid "Pools & P2P Agg"
+msgstr ""
+
+msgid "Pools & Persistence"
+msgstr ""
+
+msgid "Preempt lower-priority standby links once primary WAN passes recovery threshold."
+msgstr ""
+
+msgid "Probe / System"
+msgstr ""
+
+msgid "Promotes >=4 parallel flows & >=2 MiB into the P2P aggregation pool (Finance/Banking excluded)."
+msgstr ""
+
+msgid "Promotes clean /24 clusters (>=3 distinct nodes in 10m) to a 6h TTL dynamic set."
+msgstr ""
+
+msgid "Pure-C11 Pretrained 1D-TCN 6s Congestion Forecaster"
+msgstr ""
+
+msgid "Reserved"
+msgstr ""
+
+msgid "Run hook at mangle+5, skip lower-16-bit proxy marks, TUN interfaces, and Fake-IP 198.18.0.0/15."
+msgstr ""
+
+msgid "Runs low-budget TCP handshake trials across routed WANs and automatically populates Tier-3a steering sets."
+msgstr ""
+
+msgid "Runs only when 1m CPU load < 0.35 using a RAM-only ring buffer (zero flash wear)."
+msgstr ""
+
+msgid "Sampled"
+msgstr ""
+
+msgid "Snapshot & Raw Config"
+msgstr ""
+
+msgid "Tables 120–149"
+msgstr ""
+
+msgid "Telemetry & Matrix"
+msgstr ""
+
+msgid "Tier 1 · Explicit Policy Steering Rules (Highest Priority)"
+msgstr ""
+
+msgid "Tier 2 · P2P / Multi-Thread Aggregation Synergy"
+msgstr ""
+
+msgid "Timestamp"
+msgstr ""
+
+msgid "Trace Packet"
+msgstr ""
+
+msgid "Transparent Proxy / Fake-IP"
+msgstr ""
+
+msgid "Transparent Proxy Zero-Conflict Mode"
+msgstr ""
+
+msgid "active"
+msgstr ""
+
+msgid "mangle+5 · Zero-Conflict Plane"
+msgstr ""
+
+msgid "steered"
+msgstr ""
+
+msgid "untouched"
+msgstr ""
+
+msgid "Drag to pan · Wheel to zoom · Double-click to fit"
+msgstr ""
+
+msgid "Exit Fullscreen"
+msgstr ""
+
+msgid "Fit"
+msgstr ""
+
+msgid "Fullscreen"
+msgstr ""
+
+msgid "Reset 1:1"
+msgstr ""
+
+msgid "Zoom In"
+msgstr ""
+
+msgid "Zoom Out"
+msgstr ""
+
+msgid "%d of %d broadband lines online and sharing traffic smoothly."
+msgstr ""
+
+msgid "%d of %d broadband lines online — traffic automatically steered to healthy lines."
+msgstr ""
+
+msgid "Add Your Broadband Lines to Get Started"
+msgstr ""
+
+msgid "Add your optical or Ethernet broadband lines in one place for automatic failover and speed aggregation."
+msgstr ""
+
+msgid "All Broadband Lines Healthy"
+msgstr ""
+
+msgid "Auto-Pilot active"
+msgstr ""
+
+msgid "Check your fiber or Ethernet uplinks, or bind an existing broadband interface below."
+msgstr ""
+
+msgid "Current Multi-Broadband Mode"
+msgstr ""
+
+msgid "Enable hardware flow offloading in Firewall for zero-CPU speeds."
+msgstr ""
+
+msgid "Failover Protection Active"
+msgstr ""
+
+msgid "Full line speed with minimal router heat and CPU load."
+msgstr ""
+
+msgid "Handles daily browsing, streaming, and automatic backup smoothly."
+msgstr ""
+
+msgid "Hardware Acceleration"
+msgstr ""
+
+msgid "Lines Online"
+msgstr ""
+
+msgid "Live Download"
+msgstr ""
+
+msgid "Live Internet Speed & Ping"
+msgstr ""
+
+msgid "Live Upload"
+msgstr ""
+
+msgid "Manage Broadband"
+msgstr ""
+
+msgid "Multi-Broadband Standby"
+msgstr ""
+
+msgid "Need zoomable topology canvas, 8-stage kernel pipeline, live ip rules, route tracer, or 1D-TCN telemetry?"
+msgstr ""
+
+msgid "No Active Broadband Lines"
+msgstr ""
+
+msgid "No line drops or failover switches recorded. Your connection is steady."
+msgstr ""
+
+msgid "Ready to Connect Your Existing Broadband"
+msgstr ""
+
+msgid "Recent Line Health"
+msgstr ""
+
+msgid "Smooth & Stable"
+msgstr ""
+
+msgid "Software Forwarding"
+msgstr ""
+
+msgid "Your native router internet is running normally. Enable the orchestrator to activate multi-broadband speed-up and automatic failover."
+msgstr ""
+
+msgid "Zero-CPU ASIC Acceleration"
+msgstr ""
+
+msgid "apps optimized"
+msgstr ""
+
+msgid "%d Broadband / Service Line(s) Ready"
+msgstr ""
+
+msgid "Existing Broadband Detected"
+msgstr ""
+
+msgid "Connect Your Broadband Lines"
+msgstr ""
+
+msgid "All managed broadband lines and port assignments are active. Add another line anytime for speed-up or backup."
+msgstr ""
+
+msgid "Your lines are configured and ready. Click Enable & Apply to turn on multi-broadband management."
+msgstr ""
+
+msgid "Bind your existing router broadband with one click (zero disconnect), or edit it directly without enabling Multi-WAN."
+msgstr ""
+
+msgid "Add optical fiber or Ethernet broadband lines in one place — no complex VLAN or routing setup needed."
+msgstr ""
+
+msgid "Managed Lines"
+msgstr ""
+
+msgid "Ready to Bind"
+msgstr ""
+
+msgid "Physical Ports"
+msgstr ""
+
+msgid "+ Add Broadband Line"
+msgstr ""
+
+msgid "Connected"
+msgstr ""
+
+msgid "Waiting for IP"
+msgstr ""
+
+msgid "Account"
+msgstr ""
+
+msgid "1. Existing Router Broadband (One-Click Connect)"
+msgstr ""
+
+msgid "Optical Fiber (pon0)"
+msgstr ""
+
+msgid "Ethernet Port"
+msgstr ""
+
+msgid "Native Interface"
+msgstr ""
+
+msgid "Broadband"
+msgstr ""
+
+msgid "2. Connected Broadband & IPTV Lines"
+msgstr ""
+
+msgid "1. Connected Broadband & IPTV Lines"
+msgstr ""
+
+msgid "No broadband lines added yet. Bind an existing router interface above or click + Add Broadband Line."
+msgstr ""
+
+msgid "Home LAN (Default)"
+msgstr ""
+
+msgid "Pass-through:"
+msgstr ""
+
+msgid "Dedicated to"
+msgstr ""
+
+msgid "Home LAN"
+msgstr ""
+
+msgid "Dedicated"
+msgstr ""
+
+msgid "Used as broadband uplink by"
+msgstr ""
+
+msgid "Port Purpose"
+msgstr ""
+
+msgid "3. Physical Port Roles"
+msgstr ""
+
+msgid "2. Physical Port Roles"
+msgstr ""
+
+msgid "Port roles saved. Click Apply Now to activate."
+msgstr ""
+
+msgid "Save Port Roles"
+msgstr ""
+
+msgid "Keep ports as Home LAN for regular devices, or dedicate a port to an IPTV box or specific broadband line."
+msgstr ""
+
+msgid "Need single-line tagged VLAN multiplexing, same-VLAN macvlan multi-dial, custom MAC spoofing, or native OpenWrt interface shortcuts?"
+msgstr ""
+
+msgid "Consumer Scene Mode · Broadband & Ports"
+msgstr ""
+
+msgid "Broadband Lines & Physical Ports"
+msgstr ""
+
+msgid "Connect your fiber or Ethernet broadband lines in one click and assign simple roles to each LAN port."
+msgstr ""
+
+msgid "unbound"
+msgstr ""
+
+msgid "Uplink Services"
+msgstr ""
+
+msgid "Existing OpenWrt WANs"
+msgstr ""
+
+msgid "LAN Port & VLAN Matrix"
+msgstr ""
+
+msgid "Pro Mode · Layer 1 & 2 Topology Orchestrator"
+msgstr ""
+
+msgid "No unmanaged OpenWrt WAN interfaces detected in /etc/config/network."
+msgstr ""
+
+msgid "Your multi-broadband traffic follows this smart scenario automatically, with Auto-Pilot optimizing popular apps in the background."
+msgstr ""
+
+msgid "Active Broadband"
+msgstr ""
+
+msgid "Auto-Optimized Apps"
+msgstr ""
+
+msgid "Custom Pin Rules"
+msgstr ""
+
+msgid "Failover & Safety Protection Active"
+msgstr ""
+
+msgid "Safety Guard Ready (Standby)"
+msgstr ""
+
+msgid "Automatic broadband health monitoring, proxy loop prevention, and one-click snapshot recovery keep your home network resilient."
+msgstr ""
+
+msgid "Proxy Guard On"
+msgstr ""
+
+msgid "Proxy Guard Off"
+msgstr ""
+
+msgid "Switchover Speed"
+msgstr ""
+
+msgid "Auto-Recover Time"
+msgstr ""
+
+msgid "Click any node to trace causal cone · Drag to pan · Wheel to zoom"
+msgstr ""
+
+msgid "Simulated Burst (Bufferbloat)"
+msgstr ""
+
+msgid "Pretrained Base (Standby)"
+msgstr ""
+
+msgid "Live Baseline"
+msgstr ""
+
+msgid "Exit Burst Sim"
+msgstr ""
+
+msgid "Simulate Burst"
+msgstr ""
+
+msgid "Reset t0"
+msgstr ""
+
+msgid "Receptive Field"
+msgstr ""
+
+msgid "frames"
+msgstr ""
+
+msgid "Mid-Layer Tap"
+msgstr ""
+
+msgid "Forward Causal Cone"
+msgstr ""
+
+msgid "no past leak"
+msgstr ""
+
+msgid "Mean over 16 frames · trend"
+msgstr ""
+
+msgid "Peak burst"
+msgstr ""
+
+msgid "Click to inspect causal cone"
+msgstr ""
+
+msgid "Causal Influence"
+msgstr ""
+
+msgid "Causal RF"
+msgstr ""
+
+msgid "High Congestion"
+msgstr ""
+
+msgid "Rising Load"
+msgstr ""
+
+msgid "Clear Headroom"
+msgstr ""
+
+msgid "Stability"
+msgstr ""
+
+msgid "3-Layer CBF Safety Shield"
+msgstr ""
+
+msgid "Anti-Flap"
+msgstr ""
+
+msgid "Idle L2-Anchored SGD"
+msgstr ""
+
+msgid "Frozen Base"
+msgstr ""
+
+msgid "Anchor → BASE_WEIGHTS · Zero Flash Wear"
+msgstr ""
+
+msgid "1D-TCN Dilated Causal Convolution Path & CBF Safety Shield"
+msgstr ""
+
+msgid "SW Bridge Fallback"
+msgstr ""
+
+msgid "L2 Bridge hardware offload is inactive because Firewall Hardware Flow Offloading is disabled. Enable Software + Hardware Flow Offloading in Network -> Firewall."
+msgstr ""
+
+msgid "L2 Bridge hardware offload is missing flowtable port bindings"
+msgstr ""
+
+msgid "Click Apply Now or ensure the bridge interface is in a firewall zone with Hardware Flow Offloading enabled."
+msgstr ""
+
+msgid "Trial Lines"
+msgstr ""
+
+msgid "Click a broadband line to include or exclude it from Auto-Pilot trials (IPTV/VoIP are always excluded)."
+msgstr ""
+
+msgid "Enable at least 2 broadband lines for trial comparison"
+msgstr ""
+
+msgid "Excluded from Auto-Pilot trial:"
+msgstr ""
+
+msgid "Re-included in Auto-Pilot trial:"
+msgstr ""
+
+msgid "Participating Broadband Lines (uncheck to exclude from trial)"
+msgstr ""
+
+msgid "No eligible Internet broadband lines configured."
+msgstr ""

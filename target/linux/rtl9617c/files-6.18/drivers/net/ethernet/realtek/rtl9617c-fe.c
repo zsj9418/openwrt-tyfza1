@@ -1252,6 +1252,70 @@ static int fe_counters_show(struct seq_file *file,void *unused)
 }
 DEFINE_SHOW_ATTRIBUTE(fe_counters);
 
+/* Read-only offload telemetry consumed by the rtl9617c-multiwan LuCI app
+ * (multiwan_hw.uc reads resources/flows/state from one debugfs directory).
+ * The occupancy counters below are the driver's own table bookkeeping, so a
+ * read never touches the FE registers or the datapath. */
+static int fe_resources_show(struct seq_file *file,void *unused)
+{
+ struct rtl_fe *fe=file->private;
+ unsigned int i,source_mac=0,interface=0,mtu=0;
+
+ mutex_lock(&fe->lock);
+ for(i=0;i<FE_SOURCE_MACS;i++)
+  if(fe->source_macs[i].users)source_mac++;
+ for(i=0;i<FE_INTERFACES;i++)
+  if(fe->interfaces[i].users)interface++;
+ for(i=0;i<ARRAY_SIZE(fe->mtus);i++)
+  if(fe->mtus[i].users)mtu++;
+ seq_printf(file,"source_mac=%u/%u\n",source_mac,FE_SOURCE_MACS);
+ seq_printf(file,"interface=%u/%u\n",interface,FE_INTERFACES);
+ seq_printf(file,"mtu=%u/%u\n",mtu,(unsigned int)ARRAY_SIZE(fe->mtus));
+ seq_printf(file,"hash=%u/%u\n",
+            (unsigned int)bitmap_weight(fe->hashes,RTL_FE_HASH_ENTRIES),
+            RTL_FE_HASH_ENTRIES);
+ seq_printf(file,"counted=%u/%u\n",
+            (unsigned int)bitmap_weight(fe->counters,FE_INTERFACES),FE_COUNTERS);
+ mutex_unlock(&fe->lock);
+ return 0;
+}
+DEFINE_SHOW_ATTRIBUTE(fe_resources);
+
+static int fe_flows_summary_show(struct seq_file *file,void *unused)
+{
+ struct rtl_fe *fe=file->private;
+ struct rtl_fe_flow *flow;
+
+ mutex_lock(&fe->lock);
+ list_for_each_entry(flow,&fe->flows,list) {
+  if(!flow->published)continue;
+  seq_printf(file,"%s in=%s out=%s learned=%u\n",
+             flow->bridge?"bridge":(flow->ipv6?"ipv6":"ipv4"),
+             flow->input->netdev->name,flow->output->netdev->name,
+             flow->learned?1u:0u);
+ }
+ mutex_unlock(&fe->lock);
+ return 0;
+}
+DEFINE_SHOW_ATTRIBUTE(fe_flows_summary);
+
+/* bindings is the number of flow_block_cb registered through TC_SETUP_FT, i.e.
+ * the userspace flowtable(s) actually bound to the FE. */
+static int fe_state_show(struct seq_file *file,void *unused)
+{
+ struct rtl_fe *fe=file->private;
+ struct flow_block_cb *block;
+ unsigned int bindings=0;
+
+ mutex_lock(&fe->lock);
+ list_for_each_entry(block,&fe->blocks,driver_list)bindings++;
+ seq_printf(file,"bindings=%u enabled=%u prepared=%u requested=%u ni_ready=%u error=%d\n",
+            bindings,fe->enabled,fe->prepared,fe->requested,fe->ni_ready,fe->error);
+ mutex_unlock(&fe->lock);
+ return 0;
+}
+DEFINE_SHOW_ATTRIBUTE(fe_state);
+
 struct rtl_fe *rtl_fe_allocate(struct device *device,void __iomem *registers)
 {
  void __iomem *reo=devm_platform_ioremap_resource_byname(to_platform_device(device),"l3fe-axi-reorder");
@@ -1274,6 +1338,9 @@ struct rtl_fe *rtl_fe_allocate(struct device *device,void __iomem *registers)
  dma_wmb();
  fe->debug=debugfs_create_dir("rtl9617c-fe",NULL);
  debugfs_create_file("flows",0400,fe->debug,fe,&fe_counters_fops);
+ debugfs_create_file("resources",0400,fe->debug,fe,&fe_resources_fops);
+ debugfs_create_file("flows_summary",0400,fe->debug,fe,&fe_flows_summary_fops);
+ debugfs_create_file("state",0400,fe->debug,fe,&fe_state_fops);
  fe->bridge=fe_bridge_start(fe);
  if(IS_ERR(fe->bridge)) {
   int ret=PTR_ERR(fe->bridge);

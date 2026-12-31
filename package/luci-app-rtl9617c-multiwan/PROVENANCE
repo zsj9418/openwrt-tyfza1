@@ -1,0 +1,37 @@
+upstream  https://github.com/crysister/luci-app-rtl9617c-multiwan
+commit    0ed400a1bffcfe363ecd4ca6173646a17fb83f03   (branch main)
+license   GPL-2.0-or-later   (see LICENSE)
+
+Vendored into the TYFZA1 tree rather than pulled in as a feed: this repo's
+acceptance build must produce the firmware from the committed tree alone, and
+the crysister/rtl9617c-packages aggregator feed would also symlink eleven other
+packages (rtl9617c-pon-control, rtl9617c-pe-offload, rtl9617c-wfo, ...) into
+package/feeds/, all of which get parsed and some of which collide with this
+port at runtime. Only .github/ (the upstream standalone CI) is not copied.
+
+Local delta against the commit above -- reapply when re-vendoring:
+
+1. root/usr/share/ucode/rtl9617c/multiwan_hw.uc
+     FE_DEBUG_DIR   '/sys/kernel/debug/4f4300000.ethernet'
+                 -> '/sys/kernel/debug/rtl9617c-fe'
+     readfile(FE_DEBUG_DIR + '/flows')  ->  + '/flows_summary'
+     (two doc comments updated to match)
+2. root/usr/libexec/rtl9617c-multiwan-trackd
+     access()/popen() of FE_DEBUG_DIR + '/flows'  ->  '/flows_summary'
+3. docs/SETUP_GUIDE.md, docs/PON_L2_BRIDGE_GUIDE.md
+     same debugfs path swap; the '^bridge ' grep now targets flows_summary
+
+Why the paths differ: this port's FE is the platform device 4f5500000.pon and
+publishes telemetry from its own debugfs directory (rtl9617c-fe). The files
+`resources`, `flows_summary` and `state` are emitted in exactly the formats
+multiwan_hw.uc already parses -- see the fe_resources_show / fe_flows_summary_show
+/ fe_state_show additions in
+target/linux/rtl9617c/files-6.18/drivers/net/ethernet/realtek/rtl9617c-fe.c.
+The upstream `flows` file (the wide per-flow dump) is left untouched.
+
+Not available in this port, so those cards degrade instead of reporting data:
+  - DPI_STATUS_DEV = /proc/rtl9617c_dpi/status  (no kmod-rtl9617c-dpi here)
+  - /usr/sbin/pon-status (this port ships tyfza1-pon-control instead)
+  - the MTK accel_switch hand-off in usr/sbin/tcp-cc-apply and the view JS is
+    inert here (it is guarded by [ -f /etc/config/accel_switch ] and
+    [ -x /usr/sbin/accel-switch-apply ], neither of which exists).
